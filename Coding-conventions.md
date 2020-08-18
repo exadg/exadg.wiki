@@ -1,1 +1,14 @@
-Coding conventions
+# Coding conventions
+
+The **exadg** project uses a set of coding conventions. This page describes the main conventions we want to adhere to when contributing to **exadg**:
+
+### Naming conventions:
+
+* Names of classes, structs, namespaces follow the convention: `TimeIntegrator`, `ConvectiveOperator`, `SolverGMRES`, etc.
+* Names of variables and functions follow the convention: `time_step_size`, `evaluate_convective_term()`, `solve()`, etc.
+* Names of global variables defined outside a function or class, macros: `DEAL_II_WITH_MPI`, `MY_GLOBAL_VARIABLE`, etc.
+
+### Software design and object-oriented design principles:
+
+* The [SOLID](https://en.wikipedia.org/wiki/SOLID) principles serve as guiding principles of the **exadg** project, see also the [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) principle
+* We want to follow the principles of [agile software development](https://en.wikipedia.org/wiki/Agile_software_development)
