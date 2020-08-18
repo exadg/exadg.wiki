@@ -1,4 +1,4 @@
-# Debugging
+# Debugging with gdb
 
 To build the debug-version of the code, run the following commands
 
