@@ -33,7 +33,8 @@ doi     = {10.1016/j.jcp.2017.09.031}
 * robust DG discretization for under-resolved turbulent flows, implicit LES
 ```
 @article{Fehn2018robust,
-title   = {Robust and efficient discontinuous {G}alerkin methods for under-resolved turbulent incompressible flows},
+title   = {Robust and efficient discontinuous {G}alerkin methods for 
+           under-resolved turbulent incompressible flows},
 author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
 journal = {Journal of Computational Physics},
 volume  = {372},
@@ -45,9 +46,10 @@ doi     = {10.1016/j.jcp.2018.06.037}
 
 ```
 @article{Fehn2019Hdiv,
-author  = {Fehn, Niklas and Kronbichler, Martin and Lehrenfeld, Christoph and Lube, Gert and Schroeder, Philipp W.},
 title   = {High-order {DG} solvers for under-resolved turbulent incompressible flows: 
            {A} comparison of ${L}^{2}$ and ${H}$(div) methods},
+author  = {Fehn, Niklas and Kronbichler, Martin and Lehrenfeld, Christoph 
+           and Lube, Gert and Schroeder, Philipp W.},
 journal = {Int. J. Numer. Meth. Fluids},
 volume  = {91},
 number  = {11},
