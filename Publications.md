@@ -1,5 +1,24 @@
 # Publications
 
+## ExaDG software project
+
+```
+@InProceedings{ExaDG2020,
+title     = {{ExaDG}: High-Order Discontinuous {G}alerkin for the Exa-Scale},
+author    = {Arndt, Daniel and Fehn, Niklas and Kanschat, Guido and Kormann, Katharina 
+             and Kronbichler, Martin and Munch, Peter and Wall, Wolfgang A. and Witte, Julius},
+editor    = {Bungartz, Hans-Joachim and Reiz, Severin and Uekermann, Benjamin 
+             and Neumann, Philipp and Nagel, Wolfgang E.},
+booktitle = {Software for Exascale Computing - SPPEXA 2016-2019},
+year      = {2020},
+publisher = {Springer International Publishing},
+address   = {Cham},
+pages     = {189--224}
+}
+```
+
+**ExaDG** is an interdisciplinary effort with contributions from various fields. Please consider the following publications for citation in order to refer to certain aspects of **ExaDG**:
+
 ## incompressible Navier-Stokes solver
 
 * first publication on high-order matrix-free DG solver, parallel scalability
