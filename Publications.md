@@ -4,6 +4,20 @@
 
 ## compressible Navier-Stokes solver
 
+```
+@article{Fehn2019compressible,
+  author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+  title   = {A matrix-free high-order discontinuous {G}alerkin compressible {N}avier--{S}tokes solver: 
+             {A} performance comparison of compressible and incompressible formulations for turbulent incompressible flows},
+  journal = {Int. J. Numer. Meth. Fluids},
+  volume  = {89},
+  number  = {3},
+  pages   = {71-102},
+  doi     = {10.1002/fld.4683},
+  year    = {2019}
+}
+```
+
 ## Arbitrary Lagrangian-Eulerian (ALE) techniques
 
 ## Matrix-free implementation
