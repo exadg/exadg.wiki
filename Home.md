@@ -8,6 +8,8 @@ ExaDG's principal developers are:
 - [Martin Kronbichler](https://www.lnm.mw.tum.de/staff/martin-kronbichler/) ([@kronbichler](https://github.com/kronbichler)), Technical University of Munich, DE
 - [Peter Munch](https://www.lnm.mw.tum.de/staff/peter-muench/) ([@peterrum](https://github.com/peterrum)), Technical University of Munich and Helmholtz-Zentrum Geesthacht, DE
 
-Several developers contributed to ExaDG:
+The following people contributed to ExaDG:
 
 Tim Dockhorn, Elias Dejene, Daniel Dengler, Anian Fuchs, Shahbaz Haider, Christoph Haslinger, Johannes Heinz, Pei-Hsuan Huang, Stefan Legat, Oliver Neumann, Leon Riccius, Laura Prieto Saavedra, David Schneider, Yingxian Wang, Xuhui Zhang
+
+Their contributions are highly appreciated!
