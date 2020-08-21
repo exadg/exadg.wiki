@@ -1,6 +1,6 @@
-# ExaDG
+Welcome to the ExaDG wiki. This wiki provides information on a collection of topics with detailed explanations for those new to ExaDG.
 
-# Authors
+# Authors and contact
 
 ExaDG's principal developers are:
 
@@ -8,8 +8,10 @@ ExaDG's principal developers are:
 - [Martin Kronbichler](https://www.lnm.mw.tum.de/staff/martin-kronbichler/) ([@kronbichler](https://github.com/kronbichler)), Technical University of Munich, DE
 - [Peter Munch](https://www.lnm.mw.tum.de/staff/peter-muench/) ([@peterrum](https://github.com/peterrum)), Technical University of Munich and Helmholtz-Zentrum Geesthacht, DE
 
+# List of contributors
+
 The following people contributed to ExaDG:
 
-Tim Dockhorn, Elias Dejene, Daniel Dengler, Anian Fuchs, Shahbaz Haider, Christoph Haslinger, Johannes Heinz, Pei-Hsuan Huang, Stefan Legat, Oliver Neumann, Leon Riccius, Laura Prieto Saavedra, David Schneider, Yingxian Wang, Xuhui Zhang
+Tim Dockhorn, Elias Dejene, Daniel Dengler, Niklas Fehn, Anian Fuchs, Shahbaz Haider, Christoph Haslinger, Johannes Heinz, Pei-Hsuan Huang, Martin Kronbichler, Stefan Legat, Peter Munch, Oliver Neumann, Leon Riccius, Laura Prieto Saavedra, David Schneider, Yingxian Wang, Xuhui Zhang
 
 Their contributions are highly appreciated!
