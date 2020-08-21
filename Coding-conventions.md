@@ -1,6 +1,6 @@
 # Coding conventions
 
-The **exadg** project uses a set of coding conventions. This page describes the main conventions we want to adhere to when contributing to **exadg**:
+The **ExaDG** project uses a set of coding conventions. This page describes the main conventions we want to adhere to when contributing to **ExaDG**:
 
 ### Naming conventions:
 
