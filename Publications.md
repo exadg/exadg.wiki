@@ -2,6 +2,61 @@
 
 ## incompressible Navier-Stokes solver
 
+* first publication on high-order matrix-free DG solver, parallel scalability
+```
+@article{Krank2017,
+title   = {A high-order semi-explicit discontinuous {G}alerkin solver for 3{D} incompressible 
+           flow with application to {DNS} and {LES} of turbulent channel flow},
+author  = {Krank, Benjamin and Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+journal = {Journal of Computational Physics},
+year    = {2017},
+volume  = {348},
+pages   = {634--659},
+doi     = {10.1016/j.jcp.2017.07.039}
+}
+```
+
+* stability of projection methods, inf-sup stability, laminar flows
+```
+@article{Fehn2017stability,
+title   = {On the stability of projection methods for the incompressible {N}avier--{S}tokes 
+           equations based on high-order discontinuous {G}alerkin discretizations},
+author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+journal = {Journal of Computational Physics},
+volume  = {351},
+pages   = {392--421},
+year    = {2017},
+doi     = {10.1016/j.jcp.2017.09.031}
+}
+```
+
+* robust DG discretization for under-resolved turbulent flows, implicit LES
+```
+@article{Fehn2018robust,
+title   = {Robust and efficient discontinuous {G}alerkin methods for under-resolved turbulent incompressible flows},
+author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+journal = {Journal of Computational Physics},
+volume  = {372},
+year    = {2018},
+pages   = {667--693},
+doi     = {10.1016/j.jcp.2018.06.037}
+}
+```
+
+```
+@article{Fehn2019Hdiv,
+author  = {Fehn, Niklas and Kronbichler, Martin and Lehrenfeld, Christoph and Lube, Gert and Schroeder, Philipp W.},
+title   = {High-order {DG} solvers for under-resolved turbulent incompressible flows: 
+           {A} comparison of ${L}^{2}$ and ${H}$(div) methods},
+journal = {Int. J. Numer. Meth. Fluids},
+volume  = {91},
+number  = {11},
+pages   = {533-556},
+doi     = {10.1002/fld.4763},
+year    = {2019}
+}
+```
+
 * computational efficiency and node-level performance
 ```
 @article{Fehn2018efficiency,
