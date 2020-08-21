@@ -44,6 +44,7 @@ doi     = {10.1016/j.jcp.2018.06.037}
 }
 ```
 
+* L2 versus Hdiv-conforming discretizations, implicit LES
 ```
 @article{Fehn2019Hdiv,
 title   = {High-order {DG} solvers for under-resolved turbulent incompressible flows: 
@@ -56,6 +57,17 @@ number  = {11},
 pages   = {533-556},
 doi     = {10.1002/fld.4763},
 year    = {2019}
+}
+```
+
+* incompressible Euler flows, anomalous energy dissipation and turbulence theory
+```
+@article{Fehn2020anomalous,
+title={Numerical evidence of anomalous energy dissipation in incompressible {E}uler flows: 
+       {T}owards grid-converged results for the inviscid {T}aylor--{G}reen problem},
+author={Fehn, Niklas and Kronbichler, Martin and Munch, Peter and Wall, Wolfgang A},
+journal={arXiv preprint arXiv:2007.01656},
+year={2020}
 }
 ```
 
