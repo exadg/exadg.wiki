@@ -7,8 +7,9 @@
 ```
 @article{Fehn2019compressible,
   author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
-  title   = {A matrix-free high-order discontinuous {G}alerkin compressible {N}avier--{S}tokes solver: 
-             {A} performance comparison of compressible and incompressible formulations for turbulent incompressible flows},
+  title   = {A matrix-free high-order discontinuous {G}alerkin compressible 
+             {N}avier--{S}tokes solver: {A} performance comparison of compressible 
+             and incompressible formulations for turbulent incompressible flows},
   journal = {Int. J. Numer. Meth. Fluids},
   volume  = {89},
   number  = {3},
