@@ -27,8 +27,9 @@
 ```
 @article{dealII2020,
   title   = {The deal.{II} finite element library: {D}esign, features, and insights},
-  author  = {Daniel Arndt and Wolfgang Bangerth and Denis Davydov and Timo Heister and Luca Heltai 
-             and Martin Kronbichler and Matthias Maier and Jean-Paul Pelteret and Bruno Turcksin and David Wells},
+  author  = {Daniel Arndt and Wolfgang Bangerth and Denis Davydov 
+             and Timo Heister and Luca Heltai and Martin Kronbichler and Matthias Maier 
+             and Jean-Paul Pelteret and Bruno Turcksin and David Wells},
   journal = {Computers {\&} Mathematics with Applications},
   doi     = {10.1016/j.camwa.2020.02.022},
   year    = {2020},
