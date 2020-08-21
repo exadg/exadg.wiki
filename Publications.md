@@ -6,34 +6,59 @@
 
 ```
 @article{Fehn2019compressible,
-  author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
-  title   = {A matrix-free high-order discontinuous {G}alerkin compressible 
-             {N}avier--{S}tokes solver: {A} performance comparison of compressible 
-             and incompressible formulations for turbulent incompressible flows},
-  journal = {Int. J. Numer. Meth. Fluids},
-  volume  = {89},
-  number  = {3},
-  pages   = {71-102},
-  doi     = {10.1002/fld.4683},
-  year    = {2019}
+author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+title   = {A matrix-free high-order discontinuous {G}alerkin compressible 
+           {N}avier--{S}tokes solver: {A} performance comparison of compressible 
+           and incompressible formulations for turbulent incompressible flows},
+journal = {Int. J. Numer. Meth. Fluids},
+volume  = {89},
+number  = {3},
+pages   = {71-102},
+doi     = {10.1002/fld.4683},
+year    = {2019}
 }
 ```
 
 ## Arbitrary Lagrangian-Eulerian (ALE) techniques
 
+```
+@article{Fehn2020ALE,
+title   = {High-order arbitrary {L}agrangian--{E}ulerian discontinuous {G}alerkin methods 
+           for the incompressible {N}avier--{S}tokes equations},
+author  = {Fehn, Niklas and Heinz, Johannes and Wall, Wolfgang A and Kronbichler, Martin},
+journal = {arXiv preprint arXiv:2003.07166},
+year    = {2020}
+}
+```
+
+## Hybrid multigrid methods
+
+```
+@article{Fehn2020hybrid,
+title   = {Hybrid multigrid methods for high-order discontinuous {G}alerkin discretizations},
+author  = {Niklas Fehn and Peter Munch and Wolfgang A. Wall and Martin Kronbichler},
+journal = {Journal of Computational Physics},
+volume  = {415},
+pages   = {109538},
+year    = {2020},
+issn    = {0021-9991},
+doi     = {10.1016/j.jcp.2020.109538}
+}
+```
+
 ## Matrix-free implementation
 
 ```
 @article{Kronbichler2019fast,
-  title     = {Fast matrix-free evaluation of discontinuous {G}alerkin finite element operators},
-  author    = {Kronbichler, Martin and Kormann, Katharina},
-  journal   = {ACM Transactions on Mathematical Software (TOMS)},
-  volume    = {45},
-  number    = {3},
-  pages     = {1--40},
-  year      = {2019},
-  publisher = {ACM New York, NY, USA},
-  doi       = {10.1145/3325864}
+title     = {Fast matrix-free evaluation of discontinuous {G}alerkin finite element operators},
+author    = {Kronbichler, Martin and Kormann, Katharina},
+journal   = {ACM Transactions on Mathematical Software (TOMS)},
+volume    = {45},
+number    = {3},
+pages     = {1--40},
+year      = {2019},
+publisher = {ACM New York, NY, USA},
+doi       = {10.1145/3325864}
 }
 ```
 
@@ -41,15 +66,15 @@
 
 ```
 @article{dealII2020,
-  title   = {The deal.{II} finite element library: {D}esign, features, and insights},
-  author  = {Daniel Arndt and Wolfgang Bangerth and Denis Davydov 
-             and Timo Heister and Luca Heltai and Martin Kronbichler and Matthias Maier 
-             and Jean-Paul Pelteret and Bruno Turcksin and David Wells},
-  journal = {Computers {\&} Mathematics with Applications},
-  doi     = {10.1016/j.camwa.2020.02.022},
-  year    = {2020},
-  volume  = {in press},
-  pages   = {n/a}
+title   = {The deal.{II} finite element library: {D}esign, features, and insights},
+author  = {Daniel Arndt and Wolfgang Bangerth and Denis Davydov 
+           and Timo Heister and Luca Heltai and Martin Kronbichler and Matthias Maier 
+           and Jean-Paul Pelteret and Bruno Turcksin and David Wells},
+journal = {Computers {\&} Mathematics with Applications},
+doi     = {10.1016/j.camwa.2020.02.022},
+year    = {2020},
+volume  = {in press},
+pages   = {n/a}
 }
 ```
 
