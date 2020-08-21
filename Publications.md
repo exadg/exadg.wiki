@@ -2,6 +2,20 @@
 
 ## incompressible Navier-Stokes solver
 
+* computational efficiency and node-level performance
+```
+@article{Fehn2018efficiency,
+Author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+Title   = {Efficiency of high-performance discontinuous {G}alerkin spectral element methods for under-resolved turbulent incompressible flows},
+Journal = {Int. J. Numer. Meth. Fluids},
+volume  = {88},
+number  = {1},
+pages   = {32--54},
+year    = 2018,
+doi     = {10.1002/fld.4511}
+}
+```
+
 ## compressible Navier-Stokes solver
 
 ```
