@@ -12,3 +12,7 @@ The **ExaDG** project uses a set of coding conventions. This page describes the 
 
 * The [SOLID](https://en.wikipedia.org/wiki/SOLID) principles serve as guiding principles of the **ExaDG** project, see also the [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) principle
 * We want to follow the principles of [agile software development](https://en.wikipedia.org/wiki/Agile_software_development)
+
+### Code formatting:
+
+* We use **clang-format** to get a uniform coding style. Make sure to run clang-format for all files that have changed or added before comitting.
