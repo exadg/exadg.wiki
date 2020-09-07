@@ -1,4 +1,4 @@
-Welcome to the ExaDG wiki. This wiki provides information on a collection of topics with detailed explanations for those new to ExaDG.
+Welcome to the **ExaDG** wiki. This wiki provides information on a collection of topics with detailed explanations for those new to ExaDG.
 
 # Authors and contact
 
@@ -10,7 +10,7 @@ ExaDG's principal developers are:
 
 # List of contributors
 
-The following people contributed to ExaDG:
+The following people contributed to **ExaDG**:
 
 Tim Dockhorn, Elias Dejene, Daniel Dengler, Niklas Fehn, Anian Fuchs, Shahbaz Haider, Christoph Haslinger, Johannes Heinz, Pei-Hsuan Huang, Martin Kronbichler, Stefan Legat, Peter Munch, Oliver Neumann, Leon Riccius, Yingxian Wang, Xuhui Zhang
 
