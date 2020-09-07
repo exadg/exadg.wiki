@@ -72,6 +72,15 @@ make release
 make -j<N>
 ```
 
+### Running simulations in **ExaDG**
+
+To run your first simulations, select a solver, e.g., *incompressible_navier_stokes*, and of the flow examples for this solver in the *exadg/solvers/incompressible_navier_stokes/applications/* directory, where you can set and modify the parameters of the considered flow problem.
+
+```bash
+cd solvers/incompressible_navier_stokes/
+mpirun -np <N> ./solver /working_directory/exadg/solvers/incompressible_navier_stokes/applications/my_application/input.json
+```
+
 ## Third party libraries
 
 **ExaDG** makes use of third party libraries. Many of these libraries are not mandatory and are required only for certain special functionalities within **ExaDG**. The minimal requirement is to install **deal.II**, which itself requires **p4est**.
