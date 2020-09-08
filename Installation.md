@@ -229,4 +229,4 @@ Finally, build the **deal.II** code
 ```bash
 make -j<N>
 ```
-To finalize the installation of **ExaDG**, continue [here](https://github.com/exadg/exadg/wiki/Installation/_edit#linking-dealii-code-and-building-exadg-code).
+To finalize the installation of **ExaDG**, continue [above](https://github.com/exadg/exadg/wiki/Installation#linking-dealii-code-and-building-exadg-code).
