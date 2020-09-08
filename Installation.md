@@ -35,7 +35,7 @@ git remote add exadg git@github.com:exadg/exadg.git
 
 ### Interlude: installing third party libraries
 
-Before finalizing the installation of **ExaDG**, you first need to install third party libraries as described [below](https://github.com/exadg/exadg/wiki/Installation/_edit#third-party-libraries).
+Before finalizing the installation of **ExaDG**, you first need to install third party libraries as described [below](https://github.com/exadg/exadg/wiki/Installation#third-party-libraries).
 
 ### Linking deal.II code and building ExaDG code
 
