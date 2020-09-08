@@ -39,13 +39,14 @@ Before finalizing the installation of **ExaDG**, you first need to install third
 
 ### Linking deal.II code and building ExaDG code
 
+Create a *build* directory
 ```bash
-cd /working_directory/
-mkdir exadg-build
-cd exadg-build/
+cd /working_directory/exadg/
+mkdir build
+cd build/
 ```
 
-Copy the script *config_exadg.sh* from the *exadg/scripts/* directory to the *exadg-build/* directory,
+Copy the script *config_exadg.sh* from the *exadg/scripts/* directory to the *exadg/build/* directory,
 
 ```bash
 cp /working_directory/exadg/scripts/config_exadg.sh .
@@ -74,11 +75,14 @@ make -j<N>
 
 ### Running simulations in **ExaDG**
 
-To run your first simulations, select a solver, e.g., *incompressible_navier_stokes*, and of the flow examples for this solver in the *exadg/solvers/incompressible_navier_stokes/applications/* directory, where you can set and modify the parameters of the considered flow problem.
+Simulations are run as follows
+```bash
+mpirun -np <N> <EXE> <INPUT_FILE>
+```
+To give a concrete example, we select the *incompressible_navier_stokes* solver from the *build/solvers/* directory, and one of the flow examples for this solver located in the *solvers/incompressible_navier_stokes/applications/* directory, where you can set and modify the parameters of the considered flow problem.
 
 ```bash
-cd solvers/incompressible_navier_stokes/
-mpirun -np <N> ./solver /working_directory/exadg/solvers/incompressible_navier_stokes/applications/my_application/input.json
+mpirun -np <N> build/solvers/incompressible_navier_stokes/solver solvers/incompressible_navier_stokes/applications/my_application/input.json
 ```
 
 ## Third party libraries
