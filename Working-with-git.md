@@ -14,6 +14,18 @@ Then, get recent updates of the **ExaDG** project via
 ```bash
 git pull exadg master
 ```
+In general, it is recommended to only use ``git pull`` if no changes have been made to the code. In case you want to make developments or contribute to **ExaDG** and you need to include recent updates, use
+
+```bash
+git fetch exadg
+git rebase exadg/master
+```
+
+#### Developing and contributing
+```bash
+# update your master branch according to exadg/master
+git checkout -b development_branch
+```
 
 #### Formatting of files:
 
@@ -39,6 +51,22 @@ and finally push
 
 ```bash
 git push
+```
+
+#### Help! I messed up and want to get a clean master?
+```bash
+git branch -d master
+git checkout exadg/master
+git checkout -b master
+```
+
+#### Help! I used ``git pull`` and pushed an unwanted merge commit to the remote repository?
+```bash
+git log
+# select <commit> before merge commit
+git checkout <commit>
+git checkout -b development_branch_fix
+git push -f origin development_branch_fix:development_branch
 ```
 
 #### Contributing to **ExaDG**:
