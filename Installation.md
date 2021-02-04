@@ -41,7 +41,7 @@ Before finalizing the installation of **ExaDG**, you first need to install third
 
 Create a *build* directory
 ```bash
-cd /working_directory/exadg/
+cd $WORKING_DIRECTORY/exadg/
 mkdir build
 cd build/
 ```
@@ -49,17 +49,16 @@ cd build/
 Copy the script *config_exadg.sh* from the *exadg/scripts/* directory to the *exadg/build/* directory,
 
 ```bash
-cp /working_directory/exadg/scripts/config_exadg.sh .
+cp $WORKING_DIRECTORY/exadg/scripts/config_exadg.sh .
 ```
 
-Adjust the *config_exadg.sh* script, e.g., deactivate **deal-spectrum** (required for the evaluation of the kinetic energy spectrum) if not needed via
+Adjust the *config_exadg.sh* script, e.g., deactivate **fftw** (required for the evaluation of the kinetic energy spectrum) if not needed via
 
 ```bash
 ...
--D USE_DEAL_SPECTRUM=OFF \
+-D USE_FFTW=OFF \
 ...
 ```
-Note that the use of the **deal-spectrum** module requires **fftw** to be installed (as described below).
 
 Next, run the config-script 
 ```bash
@@ -92,7 +91,7 @@ mpirun -np <N> build/solvers/incompressible_navier_stokes/solver solvers/incompr
 To keep your working directory clean, it makes sense to use a separate folder for all third party libraries. Here, this directory is called *sw* (software)
 
 ```bash
-cd /working_directory/
+cd $WORKING_DIRECTORY
 mkdir sw
 cd sw/
 ```
@@ -107,21 +106,9 @@ Download **fftw** from the website *http://www.fftw.org/download.html* and copy 
 wget http://fftw.org/fftw-3.3.7.tar.gz
 tar -xf fftw-3.3.7.tar.gz
 cd fftw-3.3.7
-./configure --enable-mpi --prefix=/working_directory/sw/fftw-3.3.7-install
+./configure --enable-mpi --prefix=$WORKING_DIRECTORY/sw/fftw-3.3.7-install
 make
 make install
-cd ../fftw-3.3.7-install/lib/
-```
-Copy the script *combine_fftw.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
-
-```bash
-cp /working_directory/exadg/scripts/combine_fftw.sh .
-```
-
-Run the script in order to combine the two libraries *libfftw3.a* and *libfftw3_mpi.a*
-
-```bash
-bash ./combine_fftw.sh
 ```
 
 ### Metis (optional)
@@ -135,6 +122,48 @@ git clone https://github.com/scibuilder/metis.git
 cd metis
 cmake .
 make
+```
+
+### Likwid (optional)
+
+Likwid is used for performance measurements. Installation of likwid is optional for **ExaDG**
+
+Download likwid release 4.3.3 from github to folder *sw*
+
+```bash
+wget https://github.com/RRZE-HPC/likwid/archive/likwid-4.3.3.tar.gz
+```
+
+Unzip the file with tar
+
+```bash
+tar -xf likwid-4.3.3.tar.gz
+```
+
+Change into the likwid directory
+
+```bash
+cd likwid-likwid-4.3.3
+```
+
+Open the likwid config file
+
+```bash
+vi config.mk
+```
+
+Select the install directory, for example
+
+```bash
+PREFIX = $(WORKING_DIRECTORY)/sw/likwid-install
+```
+
+Build likwid and install it into the selected folder (*sudo* required to install the access daemon with proper
+permissions)
+
+```bash
+make
+sudo make install
 ```
 
 ### Trilinos (optional)
@@ -154,7 +183,7 @@ cd build/
 Copy the script *config_trilinos.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
 
 ```bash
-cp /working_directory/exadg/scripts/config_trilinos.sh .
+cp $WORKING_DIRECTORY/exadg/scripts/config_trilinos.sh .
 ```
 
 Next, adapt the installation directory as well as MPIDIR in the *config_trilinos.sh* script. 
@@ -202,7 +231,7 @@ cd dealii-build/
 Copy the script *config_dealii.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
 
 ```bash
-cp /working_directory/exadg/scripts/config_dealii.sh .
+cp $WORKING_DIRECTORY/exadg/scripts/config_dealii.sh .
 ```
 
 Next, adapt the directory settings at the top of the script and switch on **trilinos** and **metis** if desired
