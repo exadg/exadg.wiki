@@ -3,7 +3,7 @@
 To build the debug-version of the code, run the following commands
 
 ```bash
-cd /working_directory/exadg/build/
+cd $WORKING_DIRECTORY/exadg/build/
 make debug
 make -j<N>
 ```
@@ -22,7 +22,7 @@ gdb --help
 Reactivate release-version after debugging via
 
 ```bash
-cd /working_directory/exadg/build/
+cd $WORKING_DIRECTORY/exadg/build/
 make release
 make -j<N>
 ```
