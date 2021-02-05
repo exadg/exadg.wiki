@@ -73,3 +73,17 @@ git checkout <commit>
 git checkout -b development_branch_fix
 git push -f origin development_branch_fix:development_branch
 ```
+
+#### How do I delete a branch?
+Deletes branch if merged
+```bash
+git branch -d develoment_branch 
+```
+Forces deletion
+```bash
+git branch -D develoment_branch 
+```
+Deletes remote branch
+```bash
+git push <repository> --delete develoment_branch 
+```
