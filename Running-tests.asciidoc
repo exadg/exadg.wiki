@@ -1,0 +1,14 @@
+# Running tests with ctest
+
+```bash
+cd $WORKING_DIRECTORY/exadg/build/
+
+# Parallel execution of tests (each tests runs in serial)
+ctest -j <N>
+
+# As above, but with more detailed output
+ctest -j <N> -V
+
+# As above, but only for a subset of tests that contain and identifier in its name (or directory)
+ctest -j <N> - R <identifier> -V
+```
