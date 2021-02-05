@@ -17,3 +17,4 @@ The **ExaDG** project uses a set of coding conventions. This page describes the 
 
 * We use **clang-format** to get a uniform coding style. Make sure to run clang-format for all files that have changed or added before comitting.
 * In case of `if`-clauses or `for`-loops with just a single command, use brackets ``{}`` whenever this command lasts over more than one line in order to ease reading the code. 
+* `const` is a trailing keyword, i.e., write `double const value;`. This is just consistent since `double const * ptr;`, `double * const ptr;`, and `double const * const ptr;` have a different meaning.
