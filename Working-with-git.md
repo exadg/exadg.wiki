@@ -75,15 +75,13 @@ git push -f origin development_branch_fix:development_branch
 ```
 
 #### How do I delete a branch?
-Deletes branch if merged
 ```bash
+# Deletes branch if merged
 git branch -d develoment_branch 
-```
-Forces deletion
-```bash
+
+# Forces deletion
 git branch -D develoment_branch 
-```
-Deletes remote branch
-```bash
+
+# Deletes remote branch
 git push <repository> --delete develoment_branch 
 ```
