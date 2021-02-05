@@ -31,7 +31,7 @@ git checkout -b development_branch
 Run *clang-format* for all files that have been changed, e.g.,
 
 ```bash
-cd /working_directory/exadg/
+cd $WORKING_DIRECTORY/exadg/
 git status
 clang-format -i changed_file.cpp
 clang-format -i new_file.h
