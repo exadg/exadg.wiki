@@ -9,6 +9,6 @@ ctest -j <N>
 # As above, but with more detailed output
 ctest -j <N> -V
 
-# As above, but only for a subset of tests that contain and identifier in their name (or directory)
+# As above, but only for a subset of tests that contain `<identifier>` in their name (or directory)
 ctest -j <N> - R <identifier> -V
 ```
