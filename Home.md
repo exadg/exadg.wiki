@@ -6,12 +6,12 @@ If you want to start working with **ExaDG**, a detailed installation description
 
 If you want to contribute to **ExaDG**, the follwing pages might provide helpful information:
 
-* [Setting up an eclipse project](https://github.com/exadg/exadgwiki/Setting-up-an-eclipse-project)
-* [Working with git](https://github.com/exadg/exadgwiki/Working-with-git)
-* [Coding conventions](https://github.com/exadg/exadgwiki/Coding-conventions)
-* [Debugging](https://github.com/exadg/exadgwiki/Debugging)
-* [Running tests](https://github.com/exadg/exadgwiki/Running-tests)
+* [Setting up an eclipse project](https://github.com/exadg/exadg/wiki/Setting-up-an-eclipse-project)
+* [Working with git](https://github.com/exadg/exadg/wiki/Working-with-git)
+* [Coding conventions](https://github.com/exadg/exadg/wiki/Coding-conventions)
+* [Debugging](https://github.com/exadg/exadg/wiki/Debugging)
+* [Running tests](https://github.com/exadg/exadg/wiki/Running-tests)
 
 A list of publications related to **ExaDG** can be found here:
 
-* [Publications](https://github.com/exadg/exadgwiki/Publications)
+* [Publications](https://github.com/exadg/exadg/wiki/Publications)
