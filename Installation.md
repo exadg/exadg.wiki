@@ -106,10 +106,11 @@ Download **fftw** from the website *http://www.fftw.org/download.html* and copy 
 wget http://fftw.org/fftw-3.3.7.tar.gz
 tar -xf fftw-3.3.7.tar.gz
 cd fftw-3.3.7
-./configure --enable-mpi --prefix=$WORKING_DIRECTORY/sw/fftw-3.3.7-install
+./configure --enable-mpi --enable-shared --enable-static --prefix=$WORKING_DIRECTORY/sw/fftw-3.3.7-install
 make
 make install
 ```
+Note: During configuration, vectorization (AVX) can be enabled, e.g. by `--enable-avx512`.
 
 ### Metis (optional)
 
