@@ -15,6 +15,7 @@ If you want to contribute to **ExaDG**, the follwing pages might provide helpful
 * [Coding conventions](https://github.com/exadg/exadg/wiki/Coding-conventions)
 * [Debugging](https://github.com/exadg/exadg/wiki/Debugging)
 * [Running tests](https://github.com/exadg/exadg/wiki/Running-tests)
+* [Building doxygen documentation](https://github.com/exadg/exadg/wiki/Building-doxygen-documentation)
 
 A list of publications related to **ExaDG** can be found here:
 
