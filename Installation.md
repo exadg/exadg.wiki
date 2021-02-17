@@ -19,6 +19,15 @@ export WORKING_DIRECTORY=/working_directory
 
 ### Forking and cloning ExaDG
 
+Generate ssh-key via
+```bash
+cd ~/.ssh
+ssh-keygen
+# enter name of ssh-key
+# copy public <ssh-key>.pub to GitHub > Settings > SSH and GPG keys 
+ssh-add <ssh-key>
+```
+
 Fork from the **ExaDG** project *git@github.com:exadg/exadg.git*, which has to be done on the *https://github.com* website. Then clone the project 
 
 ```bash
