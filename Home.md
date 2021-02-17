@@ -4,6 +4,10 @@ If you want to start working with **ExaDG**, a detailed installation description
 
 * [Installation](https://github.com/exadg/exadg/wiki/Installation)
 
+A doxygen documentation is provided here
+
+* [Documentation](https://exadg.github.io/exadg/index.html)
+
 If you want to contribute to **ExaDG**, the follwing pages might provide helpful information:
 
 * [Setting up an eclipse project](https://github.com/exadg/exadg/wiki/Setting-up-an-eclipse-project)
