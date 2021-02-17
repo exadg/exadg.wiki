@@ -10,5 +10,5 @@ ctest -j <N>
 ctest -j <N> -V
 
 # As above, but only for a subset of tests that contain <identifier> in their name (or directory)
-ctest -j <N> - R <identifier> -V
+ctest -j <N> -R <identifier> -V
 ```
