@@ -64,6 +64,10 @@ git branch -d master
 git checkout exadg/master
 git checkout -b master
 ```
+#### How do I remove a file that has been added with ``git add``?
+```bash
+git reset <FILE>
+```
 
 #### Help! I used ``git pull`` and pushed an unwanted merge commit to the remote repository?
 ```bash
