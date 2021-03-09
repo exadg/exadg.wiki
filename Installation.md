@@ -35,6 +35,10 @@ cd ~/.ssh
 ssh-keygen
 # enter name of ssh-key
 # copy public <ssh-key>.pub to GitHub > Settings > SSH and GPG keys 
+
+# make sure that ssh-agent is running
+eval "$(ssh-agent)"
+# add key to the ssh-agent
 ssh-add <ssh-key>
 ```
 
