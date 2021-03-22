@@ -192,7 +192,7 @@ sudo make install
 
 ### Trilinos (optional)
 
-**Trilinos** (or more specifically its algrebraic multigrid solver) is currently used within the **ExaDG** project as multigrid coarse grid solver. Installing this package is optional and the default setting is to not install **trilinos**.
+**Trilinos** (or more specifically its algebraic multigrid solver) is currently used within the **ExaDG** project as multigrid coarse grid solver. Installing this package is optional and the default setting is to not install **trilinos**.
 
 Download **trilinos** and run the following commands
 
