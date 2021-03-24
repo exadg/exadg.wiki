@@ -190,6 +190,24 @@ make
 sudo make install
 ```
 
+### PETSc (optional)
+
+```bash
+wget https://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.14.5.tar.gz
+wget https://github.com/hypre-space/hypre/archive/refs/tags/v2.20.0.tar.gz
+tar xf petsc-lite-3.14.5.tar.gz
+cd petsc-3.14.5/
+```
+Copy the script *config_petsc.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
+```bash
+cp $WORKING_DIRECTORY/exadg/scripts/config_petsc.sh .
+```
+
+It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**.
+```bash
+bash config_petsc.sh
+```
+
 ### Trilinos (optional)
 
 **Trilinos** (or more specifically its algebraic multigrid solver) is currently used within the **ExaDG** project as multigrid coarse grid solver. Installing this package is optional and the default setting is to not install **trilinos**.
