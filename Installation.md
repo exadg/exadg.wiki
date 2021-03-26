@@ -203,10 +203,11 @@ Copy the script *config_petsc.sh* from the directory *exadg/scripts/* to the cur
 cp $WORKING_DIRECTORY/exadg/scripts/config_petsc.sh .
 ```
 
-It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**.
+It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**. Next, run the configuration script
 ```bash
 bash config_petsc.sh
 ```
+Finally, build PETSc as described at in the output produced by the configuration script.
 
 ### Trilinos (optional)
 
