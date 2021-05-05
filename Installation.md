@@ -33,7 +33,7 @@ Generate ssh-key via
 ```bash
 cd ~/.ssh
 ssh-keygen
-# enter name of ssh-key
+# enter name of ssh-key, e.g., github
 # copy public <ssh-key>.pub to GitHub > Settings > SSH and GPG keys 
 
 # make sure that ssh-agent is running
