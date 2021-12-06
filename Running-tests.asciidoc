@@ -3,7 +3,7 @@
 ```bash
 cd $WORKING_DIRECTORY/exadg/build/
 
-# Parallel execution of tests (each tests runs in serial)
+# Parallel execution of tests (each test runs in serial)
 ctest -j <N>
 
 # As above, but with more detailed output
