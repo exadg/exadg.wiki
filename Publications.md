@@ -96,7 +96,8 @@ doi     = {10.1002/fld.4511}
 ```
 @inproceedings{Kronbichler2021sc,
 author    = {Kronbichler, Martin and Fehn, Niklas and Munch, Peter and Bergbauer, Maximilian and 
-             Wichmann, Karl-Robert and Geitner, Carolin and Allalen, Momme and Schulz, Martin and Wall, Wolfgang A.},
+             Wichmann, Karl-Robert and Geitner, Carolin and Allalen, Momme and Schulz, Martin and 
+             Wall, Wolfgang A.},
 title     = {A Next-Generation Discontinuous {G}alerkin Fluid Dynamics Solver 
              with Application to High-Resolution Lung Airflow Simulations},
 year      = {2021},
@@ -105,7 +106,8 @@ publisher = {Association for Computing Machinery},
 address   = {New York, NY, USA},
 url       = {https://doi.org/10.1145/3458817.3476171},
 doi       = {10.1145/3458817.3476171},
-booktitle = {Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis},
+booktitle = {Proceedings of the International Conference for High Performance Computing, Networking, 
+             Storage and Analysis},
 articleno = {21},
 numpages  = {15},
 location  = {St. Louis, Missouri},
