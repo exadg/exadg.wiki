@@ -2,6 +2,7 @@
 
 ## ExaDG software project
 
+Please consider citing the following paper for acknowledging this software contribution:
 ```
 @InProceedings{ExaDG2020,
 title     = {{ExaDG}: High-Order Discontinuous {G}alerkin for the Exa-Scale},
@@ -17,23 +18,9 @@ pages     = {189--224}
 }
 ```
 
-**ExaDG** is an interdisciplinary effort with contributions from various fields. Please consider the following publications for citation in order to refer to certain aspects of **ExaDG**:
+Please consider the following publications for citation in order to refer to certain aspects/modules of **ExaDG**:
 
 ## incompressible Navier-Stokes solver
-
-* first publication on high-order matrix-free DG solver, parallel scalability
-```
-@article{Krank2017,
-title   = {A high-order semi-explicit discontinuous {G}alerkin solver for 3{D} incompressible 
-           flow with application to {DNS} and {LES} of turbulent channel flow},
-author  = {Krank, Benjamin and Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
-journal = {Journal of Computational Physics},
-year    = {2017},
-volume  = {348},
-pages   = {634--659},
-doi     = {10.1016/j.jcp.2017.07.039}
-}
-```
 
 * stability of projection methods, inf-sup stability, laminar flows
 ```
@@ -82,26 +69,88 @@ year    = {2019}
 * incompressible Euler flows, anomalous energy dissipation and turbulence theory
 ```
 @article{Fehn2020anomalous,
-title={Numerical evidence of anomalous energy dissipation in incompressible {E}uler flows: 
-       {T}owards grid-converged results for the inviscid {T}aylor--{G}reen problem},
-author={Fehn, Niklas and Kronbichler, Martin and Munch, Peter and Wall, Wolfgang A},
-journal={arXiv preprint arXiv:2007.01656},
-year={2020}
+title   = {Numerical evidence of anomalous energy dissipation in incompressible {E}uler flows: 
+           {T}owards grid-converged results for the inviscid {T}aylor--{G}reen problem},
+author  = {Fehn, Niklas and Kronbichler, Martin and Munch, Peter and Wall, Wolfgang A},
+journal = {arXiv preprint arXiv:2007.01656},
+year    = {2020}
 }
 ```
 
 * computational efficiency and node-level performance
 ```
 @article{Fehn2018efficiency,
-Author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
-Title   = {Efficiency of high-performance discontinuous {G}alerkin spectral 
+title   = {Efficiency of high-performance discontinuous {G}alerkin spectral 
            element methods for under-resolved turbulent incompressible flows},
-Journal = {Int. J. Numer. Meth. Fluids},
+author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+journal = {Int. J. Numer. Meth. Fluids},
 volume  = {88},
 number  = {1},
 pages   = {32--54},
 year    = 2018,
 doi     = {10.1002/fld.4511}
+}
+```
+
+* computational efficiency and parallel scalability
+```
+@inproceedings{Kronbichler2021sc,
+author    = {Kronbichler, Martin and Fehn, Niklas and Munch, Peter and Bergbauer, Maximilian and 
+             Wichmann, Karl-Robert and Geitner, Carolin and Allalen, Momme and Schulz, Martin and Wall, Wolfgang A.},
+title     = {A Next-Generation Discontinuous {G}alerkin Fluid Dynamics Solver 
+             with Application to High-Resolution Lung Airflow Simulations},
+year      = {2021},
+isbn      = {9781450384421},
+publisher = {Association for Computing Machinery},
+address   = {New York, NY, USA},
+url       = {https://doi.org/10.1145/3458817.3476171},
+doi       = {10.1145/3458817.3476171},
+booktitle = {Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis},
+articleno = {21},
+numpages  = {15},
+location  = {St. Louis, Missouri},
+series    = {SC '21}
+}
+```
+
+and
+
+```
+@article{Krank2017,
+title   = {A high-order semi-explicit discontinuous {G}alerkin solver for 3{D} incompressible 
+           flow with application to {DNS} and {LES} of turbulent channel flow},
+author  = {Krank, Benjamin and Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
+journal = {Journal of Computational Physics},
+year    = {2017},
+volume  = {348},
+pages   = {634--659},
+doi     = {10.1016/j.jcp.2017.07.039}
+}
+```
+
+* Arbitrary Lagrangian-Eulerian (ALE) techniques
+```
+@article{Fehn2021ale,
+title   = {High-order arbitrary {L}agrangian--{E}ulerian discontinuous {G}alerkin methods 
+           for the incompressible {N}avier--{S}tokes equations},
+author  = {Niklas Fehn and Johannes Heinz and Wolfgang A. Wall and Martin Kronbichler},
+journal = {Journal of Computational Physics},
+volume  = {430},
+pages   = {110040},
+year    = {2021},
+issn    = {0021-9991},
+doi     = {10.1016/j.jcp.2020.110040}
+}
+```
+
+* comprehensive overview of incompressible Navier-Stokes module
+```
+@phdthesis{Fehn2021phd,
+title  = {Robust and Efficient Discontinuous {G}alerkin Methods for Incompressible Flows},
+author = {Fehn, Niklas},
+year   = {2021},
+school = {Technische Universit{\"a}t M{\"u}nchen},
+url    = {https://mediatum.ub.tum.de/1601025}
 }
 ```
 
@@ -119,18 +168,6 @@ number  = {3},
 pages   = {71-102},
 doi     = {10.1002/fld.4683},
 year    = {2019}
-}
-```
-
-## Arbitrary Lagrangian-Eulerian (ALE) techniques
-
-```
-@article{Fehn2020ALE,
-title   = {High-order arbitrary {L}agrangian--{E}ulerian discontinuous {G}alerkin methods 
-           for the incompressible {N}avier--{S}tokes equations},
-author  = {Fehn, Niklas and Heinz, Johannes and Wall, Wolfgang A and Kronbichler, Martin},
-journal = {arXiv preprint arXiv:2003.07166},
-year    = {2020}
 }
 ```
 
@@ -175,9 +212,9 @@ author  = {Daniel Arndt and Wolfgang Bangerth and Denis Davydov
            and Jean-Paul Pelteret and Bruno Turcksin and David Wells},
 journal = {Computers {\&} Mathematics with Applications},
 doi     = {10.1016/j.camwa.2020.02.022},
-year    = {2020},
-volume  = {in press},
-pages   = {n/a}
+year    = {2021},
+volume  = {81},
+pages   = {407-422}
 }
 ```
 
