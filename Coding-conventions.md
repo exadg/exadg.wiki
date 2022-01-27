@@ -24,7 +24,7 @@ The **ExaDG** project uses a set of coding conventions. This page describes the 
 
 ### Namespaces and external libraries:
 
-To highlight dependencies on external libraries in the code, we do not write `using namespace xxx;` in **ExaDG**
+To highlight dependencies on external libraries in the code, we do not write `using namespace third_party_library;` for namespaces not belonging to **ExaDG**
 
 <del>``` using namespace std;```</del>
 
