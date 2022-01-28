@@ -12,3 +12,15 @@ ctest -j <N> -V
 # As above, but only for a subset of tests that contain <identifier> in their name (or directory)
 ctest -j <N> -R <identifier> -V
 ```
+
+### FAQ's
+
+#### I added a test, but the test framework does not run this test!?
+
+Note that you might have to re-configure *ExaDG* when adding tests
+
+```bash
+cd $WORKING_DIRECTORY/exadg/build/
+bash ./config_exadg.sh
+```
+Then, proceed as described above.
