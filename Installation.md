@@ -255,6 +255,18 @@ Clone the **deal.II** code
 ```bash
 git clone https://github.com/dealii/dealii.git
 ```
+
+***
+
+Alternatively, if you want to work with a release version of deal (here dealii-9.3.3), use
+```bash
+wget https://github.com/dealii/dealii/releases/download/v9.3.3/dealii-9.3.3.tar.gz
+tar -xf dealii-9.3.3.tar.gz
+```
+Note that you have to adjust paths in configuration files from _dealii_ to _dealii-9.3.3_ in this case.
+
+***
+
 Download **p4est**
 
 ```bash
