@@ -250,7 +250,7 @@ make install
 
 The **ExaDG** project uses the **deal.II** library (https://www.dealii.org/), which is an open source finite element library written in C++.
 
-Clone the **deal.II** code
+Clone the **deal.II** code (current master branch of **deal.II**'s github project)
 
 ```bash
 git clone https://github.com/dealii/dealii.git
