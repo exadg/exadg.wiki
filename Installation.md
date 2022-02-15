@@ -18,6 +18,9 @@ See the documentation/support of your linux distribution how to install **gcc**.
 ### numdiff
 To run tests in **ExaDG**, the software **numdiff** is required. See the documentation/support of your linux distribution how to install **numdiff**.
 
+### clang-format
+We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. The current version to be used is clang-format-6.0, see also issue https://github.com/exadg/exadg/issues/173.
+
 ## ExaDG code
 
 ### Working directory
