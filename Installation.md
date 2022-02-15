@@ -12,6 +12,9 @@ wget https://github.com/Kitware/CMake/releases/download/v3.19.3/cmake-3.19.3-Lin
 sudo sh cmake.sh --prefix=/usr/local/ --exclude-subdir
 ```
 
+### gcc (minimum gcc version required by ExaDG is version 9)
+See documentation/support of your linux distribution how to install **gcc**.
+
 ## ExaDG code
 
 ### Working directory
