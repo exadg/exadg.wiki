@@ -36,6 +36,11 @@ git status
 clang-format -i changed_file.cpp
 clang-format -i new_file.h
 ```
+Alternatively, use the script *indent-all* provided by **ExaDG**, which automatically fixes the indentation for all files that you have touched
+```bash
+cd $WORKING_DIRECTORY/exadg/
+./contrib/utilities/indent-all
+```
 
 ### Committing and pushing changes:
 
