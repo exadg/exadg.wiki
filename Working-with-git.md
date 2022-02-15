@@ -41,6 +41,7 @@ Alternatively, use the script *indent-all* provided by **ExaDG**, which automati
 cd $WORKING_DIRECTORY/exadg/
 ./contrib/utilities/indent-all
 ```
+Note that it might be necessary to adjust the path to clang-format at the beginning of the script.
 
 ### Committing and pushing changes:
 
