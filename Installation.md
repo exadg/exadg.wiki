@@ -16,7 +16,7 @@ sudo sh cmake.sh --prefix=/usr/local/ --exclude-subdir
 ```
 
 ### gcc (minimum gcc version required by ExaDG is version 9)
-See the documentation/support of your linux distribution how to install **gcc**.
+See the documentation/support of your linux distribution how to install **gcc** (e.g. ```sudo apt-get install gcc``` and ```sudo apt-get install g++``` on Ubuntu).
 
 ### numdiff
 To run tests in **ExaDG**, the software **numdiff** is required. See the documentation/support of your linux distribution how to install **numdiff**.
