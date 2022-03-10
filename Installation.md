@@ -4,7 +4,7 @@ This page provides detailed descriptions on how to install **ExaDG** as well as 
 
 ## Prerequisites - basic functionality
 
-Most of the software described here might be already installed on your system. Hence, you only need to install the software listed in this section if you encounter problems during the installation process.
+Most of the software described here might be already installed on your system. Hence, you only need to install the software listed in the section "Prerequisites - basic functionality" if you encounter problems during the installation process.
 
 ### git
 See the documentation/support of your linux distribution how to install **git**.
@@ -38,7 +38,7 @@ The **ExaDG** project uses the **deal.II** library (https://www.dealii.org/), wh
 
 **deal.II** itself makes use of several third party libraries. Many of these libraries are not mandatory and are required only for certain special functionalities within **ExaDG**. The minimal requirement is to install **deal.II**, which itself requires **p4est**.
 
-### Working directory
+#### Working directory
 
 Navigate to your working directory
 
