@@ -2,7 +2,9 @@
 
 This page provides detailed descriptions on how to install **ExaDG** as well as the **third party libraries** this project depends on. Configuration scripts are provided by the **ExaDG** project, so that you only need to adjust directory settings and switch off/on different modules according to your needs.
 
-## Prerequisites
+## Prerequisites - basic functionality
+
+Most of the software described here might be already installed on your system. Hence, you only need to install the software listed in this section if you encounter problems during the installation process.
 
 ### git
 See the documentation/support of your linux distribution how to install **git**.
@@ -30,7 +32,11 @@ You might need to install these packages in order to install **Trilinos**/**PETS
 ### clang-format
 We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. The current version to be used is clang-format-6.0, see also issue https://github.com/exadg/exadg/issues/173.
 
-## ExaDG code
+## deal.II
+
+The **ExaDG** project uses the **deal.II** library (https://www.dealii.org/), which is an open source finite element library written in C++.
+
+**deal.II** itself makes use of several third party libraries. Many of these libraries are not mandatory and are required only for certain special functionalities within **ExaDG**. The minimal requirement is to install **deal.II**, which itself requires **p4est**.
 
 ### Working directory
 
@@ -44,6 +50,133 @@ Add the following variable to your environment (in case you want to make the set
 ```bash
 export WORKING_DIRECTORY=/working_directory
 ```
+
+TODO: To keep your working directory clean, it makes sense to use a separate folder for all third party libraries. Here, this directory is called *sw* (software)
+
+```bash
+cd $WORKING_DIRECTORY
+mkdir sw
+cd sw/
+```
+
+### Metis (optional)
+
+The graph partitioning library **metis** is required for some functionalities in the **ExaDG** code. Installing this package is optional and the default setting is to not install **metis**.
+
+Download **metis** and run the following commands
+
+```bash
+git clone https://github.com/scibuilder/metis.git
+cd metis
+cmake .
+make
+```
+
+### PETSc (optional)
+
+```bash
+wget https://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.14.5.tar.gz
+wget https://github.com/hypre-space/hypre/archive/refs/tags/v2.20.0.tar.gz -O hypre-v2.20.0.tar.gz 
+tar xf petsc-lite-3.14.5.tar.gz
+cd petsc-3.14.5/
+```
+Copy the script *config_petsc.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
+```bash
+cp $WORKING_DIRECTORY/exadg/scripts/config_petsc.sh .
+```
+
+It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` (or the option `--download-fblaslapack=1` to have it automatically downloaded and installed) and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**. Next, run the configuration script
+```bash
+bash config_petsc.sh
+```
+Finally, build PETSc as described in the output produced by the configuration script.
+
+### Trilinos (optional)
+
+**Trilinos** (or more specifically its algebraic multigrid solver) is currently used within the **ExaDG** project as multigrid coarse grid solver. Installing this package is optional and the default setting is to not install **trilinos**.
+
+Download **trilinos** and run the following commands
+
+```bash
+wget https://github.com/trilinos/Trilinos/archive/trilinos-release-12-12-1.tar.gz
+tar xf trilinos-release-12-12-1.tar.gz 
+cd Trilinos-trilinos-release-12-12-1/
+
+mkdir build
+cd build/
+```
+Copy the script *config_trilinos.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
+
+```bash
+cp $WORKING_DIRECTORY/exadg/scripts/config_trilinos.sh .
+```
+
+Next, adapt the installation directory as well as MPIDIR in the *config_trilinos.sh* script. 
+
+Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``. On your linux workstation, use e.g. `whereis mpicc` (e.g. resulting in MPIDIR=/usr).
+
+Run the configure script and build the **trilinos** code
+
+```bash
+bash ./config_trilinos.sh
+make -j<N>
+make install
+```
+
+### deal.II
+
+Clone the **deal.II** code (current master branch of **deal.II**'s github project)
+
+```bash
+git clone https://github.com/dealii/dealii.git
+```
+
+***
+
+Alternatively, if you want to work with a release version of deal (here dealii-9.3.3), use
+```bash
+wget https://github.com/dealii/dealii/releases/download/v9.3.3/dealii-9.3.3.tar.gz
+tar -xf dealii-9.3.3.tar.gz
+```
+Note that you have to adjust paths in configuration files from _dealii_ to _dealii-9.3.3_ in this case.
+
+***
+
+Download and install **p4est**
+
+```bash
+wget http://p4est.github.io/release/p4est-2.0.tar.gz
+dealii/doc/external-libs/p4est-setup.sh p4est-2.0.tar.gz `pwd`
+```
+Create a *build* directory
+
+```bash
+mkdir build
+cd build/
+```
+Copy the script *config_dealii.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
+
+```bash
+cp $WORKING_DIRECTORY/exadg/scripts/config_dealii.sh .
+```
+
+Next, adapt the directory settings at the top of the script and switch on **metis**, **petsc**, **trilinos** (if desired) and adjust the directories (if switched on)
+
+```bash
+...
+-D DEAL_II_WITH_TRILINOS:BOOL="ON" \
+-D DEAL_II_WITH_METIS:BOOL="ON" \
+...
+```
+
+Run the configure script and build the **deal.II** code
+
+```bash
+bash ./config_dealii.sh
+make -j<N>
+```
+
+## ExaDG
 
 ### Forking and cloning ExaDG
 
@@ -74,68 +207,7 @@ git remote -v
 git remote add exadg git@github.com:exadg/exadg.git
 ```
 
-### Interlude: installing third party libraries
-
-Before finalizing the installation of **ExaDG**, you first need to install third party libraries as described [below](https://github.com/exadg/exadg/wiki/Installation#third-party-libraries).
-
-### Building ExaDG code
-
-Create a *build* directory
-```bash
-cd $WORKING_DIRECTORY/exadg/
-mkdir build
-cd build/
-```
-
-Copy the script *config_exadg.sh* from the *exadg/scripts/* directory to the *exadg/build/* directory,
-
-```bash
-cp $WORKING_DIRECTORY/exadg/scripts/config_exadg.sh .
-```
-
-Adjust the *config_exadg.sh* script, e.g., deactivate **fftw** (required for the evaluation of the kinetic energy spectrum) if not needed via
-
-```bash
-...
--D USE_FFTW=OFF \
-...
-```
-
-Next, run the config-script 
-```bash
-bash ./config_exadg.sh
-```
-
-and build the code
-
-```bash
-make release
-make -j<N>
-```
-
-### Running simulations in **ExaDG**
-
-Simulations are run as follows
-```bash
-mpirun -np <N> <EXE> <INPUT_FILE>
-```
-To give a concrete example, we select the incompressible Navier-Stokes module in the *applications/incompressible_navier_stokes/* directory and one of the flow examples located in this directory, where you can set and modify the parameters of the considered flow problem.
-
-```bash
-mpirun -np <N> build/applications/incompressible_navier_stokes/my_app/solver applications/incompressible_navier_stokes/my_app/input.json
-```
-
-## Third party libraries
-
-**ExaDG** makes use of third party libraries. Many of these libraries are not mandatory and are required only for certain special functionalities within **ExaDG**. The minimal requirement is to install **deal.II**, which itself requires **p4est**.
-
-To keep your working directory clean, it makes sense to use a separate folder for all third party libraries. Here, this directory is called *sw* (software)
-
-```bash
-cd $WORKING_DIRECTORY
-mkdir sw
-cd sw/
-```
+Before finalizing the installation of **ExaDG**, you may first want to install (optional) third party libraries as described below:
 
 ### fftw (optional)
 
@@ -152,19 +224,6 @@ make
 make install
 ```
 Note: During configuration, vectorization (AVX) can be enabled, e.g. by `--enable-avx512`.
-
-### Metis (optional)
-
-The graph partitioning library **metis** is required for some functionalities in the **ExaDG** code. Installing this package is optional and the default setting is to not install **metis**.
-
-Download **metis** and run the following commands
-
-```bash
-git clone https://github.com/scibuilder/metis.git
-cd metis
-cmake .
-make
-```
 
 ### Likwid (optional)
 
@@ -219,124 +278,49 @@ make
 sudo make install # sudo required to install the access daemon with proper permissions
 ```
 
-### PETSc (optional)
+### Building ExaDG code
 
+Create a *build* directory
 ```bash
-wget https://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.14.5.tar.gz
-wget https://github.com/hypre-space/hypre/archive/refs/tags/v2.20.0.tar.gz -O hypre-v2.20.0.tar.gz 
-tar xf petsc-lite-3.14.5.tar.gz
-cd petsc-3.14.5/
-```
-Copy the script *config_petsc.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
-```bash
-cp $WORKING_DIRECTORY/exadg/scripts/config_petsc.sh .
-```
-
-It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` (or the option `--download-fblaslapack=1` to have it automatically downloaded and installed) and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**. Next, run the configuration script
-```bash
-bash config_petsc.sh
-```
-Finally, build PETSc as described in the output produced by the configuration script.
-
-### Trilinos (optional)
-
-**Trilinos** (or more specifically its algebraic multigrid solver) is currently used within the **ExaDG** project as multigrid coarse grid solver. Installing this package is optional and the default setting is to not install **trilinos**.
-
-Download **trilinos** and run the following commands
-
-```bash
-wget https://github.com/trilinos/Trilinos/archive/trilinos-release-12-12-1.tar.gz
-tar xf trilinos-release-12-12-1.tar.gz 
-cd Trilinos-trilinos-release-12-12-1/
-
+cd $WORKING_DIRECTORY/exadg/
 mkdir build
 cd build/
 ```
-Copy the script *config_trilinos.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
+
+Copy the script *config_exadg.sh* from the *exadg/scripts/* directory to the *exadg/build/* directory,
 
 ```bash
-cp $WORKING_DIRECTORY/exadg/scripts/config_trilinos.sh .
+cp $WORKING_DIRECTORY/exadg/scripts/config_exadg.sh .
 ```
 
-Next, adapt the installation directory as well as MPIDIR in the *config_trilinos.sh* script. 
-
-Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``. On your linux workstation, use e.g. `whereis mpicc` (e.g. resulting in MPIDIR=/usr).
-
-Then, run the script
-
-```bash
-bash ./config_trilinos.sh
-```
-
-Finally, build the code
-
-```bash
-make -j<N>
-make install
-```
-
-### deal.II (mandatory)
-
-The **ExaDG** project uses the **deal.II** library (https://www.dealii.org/), which is an open source finite element library written in C++.
-
-Clone the **deal.II** code (current master branch of **deal.II**'s github project)
-
-```bash
-git clone https://github.com/dealii/dealii.git
-```
-
-***
-
-Alternatively, if you want to work with a release version of deal (here dealii-9.3.3), use
-```bash
-wget https://github.com/dealii/dealii/releases/download/v9.3.3/dealii-9.3.3.tar.gz
-tar -xf dealii-9.3.3.tar.gz
-```
-Note that you have to adjust paths in configuration files from _dealii_ to _dealii-9.3.3_ in this case.
-
-***
-
-Download **p4est**
-
-```bash
-wget http://p4est.github.io/release/p4est-2.0.tar.gz
-```
-and run the command
-
-```bash
-dealii/doc/external-libs/p4est-setup.sh p4est-2.0.tar.gz `pwd`
-```
-Create a *dealii-build* directory
-
-```bash
-mkdir dealii-build
-cd dealii-build/
-```
-Copy the script *config_dealii.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
-
-```bash
-cp $WORKING_DIRECTORY/exadg/scripts/config_dealii.sh .
-```
-
-Next, adapt the directory settings at the top of the script and switch on **trilinos** and **metis** if desired
+Adjust the *config_exadg.sh* script, e.g., deactivate **fftw** (required for the evaluation of the kinetic energy spectrum) if not needed via
 
 ```bash
 ...
--D DEAL_II_WITH_TRILINOS:BOOL="ON" \
--D DEAL_II_WITH_METIS:BOOL="ON" \
+-D USE_FFTW=OFF \
 ...
 ```
-and adjust the directory if necessary.
 
-Run the config-script
-
+Next, run the config-script 
 ```bash
-bash ./config_dealii.sh
+bash ./config_exadg.sh
 ```
 
-Finally, build the **deal.II** code
+and build the code
 
 ```bash
+make release
 make -j<N>
 ```
-To finalize the installation of **ExaDG**, continue [above](https://github.com/exadg/exadg/wiki/Installation#building-exadg-code).
+
+### Running simulations in **ExaDG**
+
+Simulations are run as follows
+```bash
+mpirun -np <N> <EXE> <INPUT_FILE>
+```
+To give a concrete example, we select the incompressible Navier-Stokes module in the *applications/incompressible_navier_stokes/* directory and one of the flow examples located in this directory, where you can set and modify the parameters of the considered flow problem.
+
+```bash
+mpirun -np <N> build/applications/incompressible_navier_stokes/my_app/solver applications/incompressible_navier_stokes/my_app/input.json
+```
