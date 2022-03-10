@@ -26,6 +26,9 @@ To run tests in **ExaDG**, the software **numdiff** is required. See the documen
 ### Python
 You might need to install **python** in order to install **PETSc**. Since **PETSc** is optional, installation of **python** is optional as well, and **python** might already be pre-installed on your system. See the documentation/support of your linux distribution how to install **phyton** (e.g. ```sudo apt install python``` on Ubuntu).
 
+### BLAS, LAPACK, BOOST
+You might need to install these packages in order to install **Trilinos**. Since **Trilinos** is optional, installation of these packages is optional as well, and they might already be pre-installed on your system. See the documentation/support of your linux distribution how to install them (e.g. ```sudo apt-get install libblas-dev liblapack-dev libboost-all-dev``` on Ubuntu).
+
 ### clang-format
 We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. The current version to be used is clang-format-6.0, see also issue https://github.com/exadg/exadg/issues/173.
 
@@ -259,7 +262,7 @@ cp $WORKING_DIRECTORY/exadg/scripts/config_trilinos.sh .
 
 Next, adapt the installation directory as well as MPIDIR in the *config_trilinos.sh* script. 
 
-Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``.
+Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``. On your linux workstation, use e.g. `whereis mpich`(if using `mpich`).
 
 Then, run the script
 
