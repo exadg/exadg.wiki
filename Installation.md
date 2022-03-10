@@ -260,7 +260,7 @@ cp $WORKING_DIRECTORY/exadg/scripts/config_trilinos.sh .
 
 Next, adapt the installation directory as well as MPIDIR in the *config_trilinos.sh* script. 
 
-Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``. On your linux workstation, use e.g. `whereis mpich`(if using `mpich`).
+Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``. On your linux workstation, use e.g. `whereis mpicc` (e.g. resulting in MPIDIR=/usr).
 
 Then, run the script
 
