@@ -18,6 +18,8 @@ sudo sh cmake.sh --prefix=/usr/local/ --exclude-subdir
 ### gcc (minimum gcc version required by ExaDG is version 9)
 See the documentation/support of your linux distribution how to install **gcc**.
 
+### MPI
+See the documentation/support of your linux distribution how to install **mpi** (e.g. ```sudo apt install mpich``` on Ubuntu).
 ### numdiff
 To run tests in **ExaDG**, the software **numdiff** is required. See the documentation/support of your linux distribution how to install **numdiff**.
 
@@ -219,7 +221,7 @@ It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRA
 ```bash
 bash config_petsc.sh
 ```
-Finally, build PETSc as described at in the output produced by the configuration script.
+Finally, build PETSc as described in the output produced by the configuration script.
 
 ### Trilinos (optional)
 
