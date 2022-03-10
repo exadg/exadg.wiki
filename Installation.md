@@ -32,13 +32,7 @@ You might need to install these packages in order to install **Trilinos**/**PETS
 ### clang-format
 We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. The current version to be used is clang-format-6.0, see also issue https://github.com/exadg/exadg/issues/173.
 
-## deal.II
-
-The **ExaDG** project uses the **deal.II** library (https://www.dealii.org/), which is an open source finite element library written in C++.
-
-**deal.II** itself makes use of several third party libraries. Many of these libraries are not mandatory and are required only for certain special functionalities within **ExaDG**. The minimal requirement is to install **deal.II**, which itself requires **p4est**.
-
-#### Working directory
+## Working directory
 
 Navigate to your working directory
 
@@ -58,6 +52,13 @@ cd $WORKING_DIRECTORY
 mkdir sw
 cd sw/
 ```
+
+
+## deal.II
+
+The **ExaDG** project uses the **deal.II** library (https://www.dealii.org/), which is an open source finite element library written in C++.
+
+**deal.II** itself makes use of several third party libraries. Many of these libraries are not mandatory and are required only for certain special functionalities within **ExaDG**. The minimal requirement is to install **deal.II**, which itself requires **p4est**.
 
 ### Metis (optional)
 
