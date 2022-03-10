@@ -4,6 +4,9 @@ This page provides detailed descriptions on how to install **ExaDG** as well as 
 
 ## Prerequisites
 
+### git
+See the documentation/support of your linux distribution how to install **git**.
+
 ### cmake (minimum cmake version required by ExaDG and deal.II is currently 3.1.0)
 
 Install manually if your current **cmake** version is older, e.g.
