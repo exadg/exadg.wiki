@@ -23,6 +23,9 @@ See the documentation/support of your linux distribution how to install **mpi** 
 ### numdiff
 To run tests in **ExaDG**, the software **numdiff** is required. See the documentation/support of your linux distribution how to install **numdiff**.
 
+### Python
+You might need to install **python** in order to install **PETSc**. Since **PETSc** is optional, installation of **python** is optional as well, and **python** might already be pre-installed on your system. See the documentation/support of your linux distribution how to install **phyton** (e.g. ```sudo apt install python``` on Ubuntu).
+
 ### clang-format
 We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. The current version to be used is clang-format-6.0, see also issue https://github.com/exadg/exadg/issues/173.
 
@@ -203,6 +206,17 @@ permissions)
 make
 sudo make install
 ```
+The following steps are required to install **likwid**, see also [github - likwid download-build-and-install](https://github.com/RRZE-HPC/likwid#download-build-and-install):
+
+```bash
+VERSION=stable
+wget http://ftp.fau.de/pub/likwid/likwid-$VERSION.tar.gz
+tar -xaf likwid-$VERSION.tar.gz
+cd likwid-*
+vi config.mk # configure build, e.g. change installation prefix and architecture flags
+make
+sudo make install # sudo required to install the access daemon with proper permissions
+```
 
 ### PETSc (optional)
 
@@ -217,7 +231,7 @@ Copy the script *config_petsc.sh* from the directory *exadg/scripts/* to the cur
 cp $WORKING_DIRECTORY/exadg/scripts/config_petsc.sh .
 ```
 
-It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**. Next, run the configuration script
+It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` (or the option `--download-fblaslapack=1` to have it automatically downloaded and installed) and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**. Next, run the configuration script
 ```bash
 bash config_petsc.sh
 ```
