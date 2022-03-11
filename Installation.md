@@ -215,11 +215,12 @@ Download **fftw** from the website *http://www.fftw.org/download.html*
 wget http://fftw.org/fftw-3.3.7.tar.gz
 tar -xf fftw-3.3.7.tar.gz
 cd fftw-3.3.7
-./configure --enable-mpi --enable-shared --enable-static --prefix=$WORKING_DIRECTORY/fftw-3.3.7-install
+cp $WORKING_DIRECTORY/exadg/scripts/config_fftw.sh .
+bash config_fftw.sh
 make
 make install
 ```
-Note: During configuration, vectorization (AVX) can be enabled, e.g. by `--enable-avx512`.
+Note: In the figure script, vectorization (AVX) can be enabled, e.g. by `--enable-avx512`. Please make adjustments according to your system.
 
 ### Likwid (optional)
 
@@ -291,13 +292,7 @@ Copy the script *config_exadg.sh* from the *exadg/scripts/* directory to the *ex
 cp $WORKING_DIRECTORY/exadg/scripts/config_exadg.sh .
 ```
 
-Adjust the *config_exadg.sh* script, e.g., deactivate **fftw** (required for the evaluation of the kinetic energy spectrum) if not needed via
-
-```bash
-...
--D USE_FFTW=OFF \
-...
-```
+Adjust the *config_exadg.sh* script, e.g., deactivate **fftw** (required for the evaluation of the kinetic energy spectrum) if not needed via ```-D USE_FFTW=OFF \```
 
 Next, run the config-script 
 ```bash
