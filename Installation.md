@@ -269,7 +269,9 @@ VERSION=stable
 wget http://ftp.fau.de/pub/likwid/likwid-$VERSION.tar.gz
 tar -xaf likwid-$VERSION.tar.gz
 cd likwid-*
-vi config.mk # configure build, change installation prefix (and architecture flags), e.g. PREFIX = $(WORKING_DIRECTORY)/likwid-install
+# configure build, change installation prefix (and architecture flags), 
+# e.g. use PREFIX = /usr/local/likwid-install
+vi config.mk
 make
 sudo make install # sudo required to install the access daemon with proper permissions
 ```
