@@ -279,6 +279,7 @@ vi config.mk
 make
 sudo make install # sudo required to install the access daemon with proper permissions
 ```
+You might need to install ```sudo apt install likwid``` to use likwid-mpirun.
 
 ### Building ExaDG code
 
