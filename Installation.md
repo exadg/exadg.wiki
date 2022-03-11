@@ -184,6 +184,8 @@ Run the configure script and build the **deal.II** code
 ```bash
 bash ./config_dealii.sh
 make -j<N>
+# optional
+make install
 ```
 
 ## ExaDG
