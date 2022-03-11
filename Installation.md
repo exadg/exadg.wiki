@@ -279,7 +279,16 @@ vi config.mk
 make
 sudo make install # sudo required to install the access daemon with proper permissions
 ```
-You might need to install ```sudo apt install likwid``` to use likwid-mpirun.
+For ease of use, you might want to add an alias for `likwid-mpirun` to your ~/.bashrc file
+```bash
+alias likwid-mpirun='/path/to/likwid-install/bin/likwid-mpirun'
+```
+Note that e.g. on Ubuntu, likwid might also be available by ```sudo apt install likwid```.
+
+When running ExaDG application with likwid, we mainly use the `MEM_DP` option. To run applications, use
+```bash
+likwid-mpirun -n <N> -g MEM_DP -m <EXE> <INPUT_FILE>
+```
 
 ### Building ExaDG code
 
