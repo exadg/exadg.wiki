@@ -227,45 +227,8 @@ Note: In the figure script, vectorization (AVX) can be enabled, e.g. by `--enabl
 
 ### Likwid (optional)
 
-Likwid is used for performance measurements. Installation of likwid is optional for **ExaDG**
+Likwid is used for performance measurements. Installation of likwid is optional for **ExaDG**.
 
-Download likwid release 4.3.3 from github to your WORKING_DIRECTORY
-
-```bash
-wget https://github.com/RRZE-HPC/likwid/archive/likwid-4.3.3.tar.gz
-```
-
-Unzip the file with tar
-
-```bash
-tar -xf likwid-4.3.3.tar.gz
-```
-
-Change into the likwid directory
-
-```bash
-cd likwid-likwid-4.3.3
-```
-
-Open the likwid config file
-
-```bash
-vi config.mk
-```
-
-Select the install directory, for example
-
-```bash
-PREFIX = $(WORKING_DIRECTORY)/likwid-install
-```
-
-Build likwid and install it into the selected folder (*sudo* required to install the access daemon with proper
-permissions)
-
-```bash
-make
-sudo make install
-```
 The following steps are required to install **likwid**, see also [github - likwid download-build-and-install](https://github.com/RRZE-HPC/likwid#download-build-and-install):
 
 ```bash
@@ -279,6 +242,14 @@ vi config.mk
 make
 sudo make install # sudo required to install the access daemon with proper permissions
 ```
+For the previous version 4.3.3 of **likwid** (used successfully with **ExaDG**), follow these steps
+```bash
+wget https://github.com/RRZE-HPC/likwid/archive/likwid-4.3.3.tar.gz
+tar -xf likwid-4.3.3.tar.gz
+cd likwid-likwid-4.3.3
+```
+and then continue with the *config.mk* script as described above.
+
 For ease of use, you might want to add an alias for `likwid-mpirun` to your ~/.bashrc file
 ```bash
 alias likwid-mpirun='/path/to/likwid-install/bin/likwid-mpirun'
