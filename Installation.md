@@ -32,6 +32,9 @@ You might need to install these packages in order to install **Trilinos**/**PETS
 ### clang-format
 We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. The current version to be used is clang-format-6.0, see also issue https://github.com/exadg/exadg/issues/173. **ExaDG**'s main directory contains the file *.clang-format* containing all the information for formatting.
 
+### Doxygen 
+See the documentation/support of your linux distribution how to install Doxygen (e.g. `sudo apt-get install doxygen` for Ubuntu).
+
 ## Working directory
 
 Navigate to your working directory
