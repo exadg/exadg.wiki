@@ -65,6 +65,7 @@ The graph partitioning library **metis** is required for some functionalities in
 To install **metis**, run the following commands
 
 ```bash
+cd $WORKING_DIRECTORY
 git clone https://github.com/scibuilder/metis.git
 cd metis
 cmake .
@@ -74,6 +75,7 @@ make
 ### PETSc (optional)
 
 ```bash
+cd $WORKING_DIRECTORY
 wget https://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.14.5.tar.gz
 wget https://github.com/hypre-space/hypre/archive/refs/tags/v2.20.0.tar.gz -O hypre-v2.20.0.tar.gz 
 tar xf petsc-lite-3.14.5.tar.gz
@@ -97,6 +99,7 @@ The output produced by the configuration script explains exactly how to build **
 Download **trilinos** and run the following commands
 
 ```bash
+cd $WORKING_DIRECTORY
 wget https://github.com/trilinos/Trilinos/archive/trilinos-release-12-12-1.tar.gz
 tar xf trilinos-release-12-12-1.tar.gz 
 cd Trilinos-trilinos-release-12-12-1/
@@ -144,12 +147,20 @@ Note that you have to adjust paths in configuration files from _dealii_ to _deal
 Download and install **p4est**
 
 ```bash
+cd $WORKING_DIRECTORY
+mkdir p4est
+cd p4est
 wget http://p4est.github.io/release/p4est-2.0.tar.gz
-dealii/doc/external-libs/p4est-setup.sh p4est-2.0.tar.gz `pwd`
+cp $WORKING_DIRECTORY/exadg/scripts/config_p4est.sh .
+# set directories in configure script
+vi config_p4est.sh
+# running the configure script also installs p4est
+bash config_p4est.sh
 ```
 Create a *build* directory
 
 ```bash
+cd $WORKING_DIRECTORY/dealii
 mkdir build
 cd build/
 ```
