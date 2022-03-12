@@ -248,7 +248,7 @@ The following steps are required to install **likwid**, see also [github - likwi
 VERSION=stable
 wget http://ftp.fau.de/pub/likwid/likwid-$VERSION.tar.gz
 tar -xaf likwid-$VERSION.tar.gz
-cd likwid-*
+cd likwid-<version>
 # configure build, change installation prefix (and architecture flags), 
 # e.g. use PREFIX = /usr/local/likwid-install
 vi config.mk
