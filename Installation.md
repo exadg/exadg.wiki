@@ -1,6 +1,7 @@
-# Installation
 
 This page provides detailed descriptions on how to install **ExaDG** as well as the **third party libraries** this project depends on. Configuration scripts are provided by the **ExaDG** project, so that you only need to adjust directory settings and switch off/on different modules according to your needs.
+
+Most **ExaDG** developers use a native Linux system based on Debian, RedHat, etc. If you want to use other operating systems, please have a look at the support provided by the **deal.II** community and its [wiki](https://github.com/dealii/dealii/wiki).
 
 ## Prerequisites - basic functionality
 
@@ -63,6 +64,7 @@ eval "$(ssh-agent)"
 # add key to the ssh-agent
 ssh-add <ssh-key>
 ```
+In case git asks you for your name or email address and you would like to know more about this, see [here](https://github.com/exadg/exadg/wiki/Working-with-git#git-ask-me-for-my-name-and-email-address).
 
 Fork from the **ExaDG** project *git@github.com:exadg/exadg.git*, which has to be done on the *https://github.com* website. Then clone the project 
 
@@ -317,3 +319,7 @@ and build the code
 make release
 make -j<N>
 ```
+
+To run simulations with ExaDG, see [Running simulations](https://github.com/exadg/exadg/wiki/Running-simulations).
+
+To run tests with ExaDG, see [Running tests](https://github.com/exadg/exadg/wiki/Running-tests).
