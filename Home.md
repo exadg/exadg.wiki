@@ -14,6 +14,7 @@ A doxygen documentation is provided here
 
 If you want to contribute to **ExaDG**, the following pages might provide helpful information:
 
+* [Setting up a project in KDevelop](https://github.com/exadg/exadg/wiki/Setting-up-a-project-in-KDevelop)
 * [Setting up a project in Eclipse](https://github.com/exadg/exadg/wiki/Setting-up-a-project-in-Eclipse)
 * [Working with git](https://github.com/exadg/exadg/wiki/Working-with-git)
 * [Coding conventions](https://github.com/exadg/exadg/wiki/Coding-conventions)
