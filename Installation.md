@@ -49,6 +49,37 @@ export WORKING_DIRECTORY=/working_directory
 ```
 Most configuration scripts provided by **ExaDG** make use of `WORKING_DIRECTORY` for ease of use. It is further assumed that you install all libraries (ExaDG, deal.II, and other TPLs) in the same working directory. In case you want to introduce additional directories (e.g. a separate directory for all TPLs), please make sure to adjust paths in configuration scripts according to your structure of directories.
 
+## Downloading ExaDG
+
+Generate ssh-key via
+```bash
+cd ~/.ssh
+ssh-keygen
+# enter name of ssh-key, e.g., github
+# copy public <ssh-key>.pub to GitHub > Settings > SSH and GPG keys 
+
+# make sure that ssh-agent is running
+eval "$(ssh-agent)"
+# add key to the ssh-agent
+ssh-add <ssh-key>
+```
+
+Fork from the **ExaDG** project *git@github.com:exadg/exadg.git*, which has to be done on the *https://github.com* website. Then clone the project 
+
+```bash
+git clone git@github.com:github_username/exadg.git
+cd exadg/
+```
+
+For ease of use, it makes sense to add a remote (see also [here](https://docs.github.com/en/github/using-git/adding-a-remote) for details)
+
+```bash
+git remote -v
+git remote add exadg git@github.com:exadg/exadg.git
+```
+
+Before finalizing the installation of **ExaDG**, you may first want to install (optional) third party libraries as described in detail in the following.
+
 
 ## deal.II
 
@@ -129,7 +160,7 @@ make -j<N>
 make install
 ```
 
-### deal.II
+### deal.II (mandatory)
 
 Clone the **deal.II** code (current master branch of **deal.II**'s github project)
 
@@ -148,7 +179,7 @@ Note that you have to adjust paths in configuration files from _dealii_ to _deal
 
 ***
 
-Download and install **p4est**
+Download and install **p4est** (mandatory)
 
 ```bash
 cd $WORKING_DIRECTORY
@@ -192,38 +223,9 @@ make -j<N>
 make install
 ```
 
-## ExaDG
+## Installing ExaDG
 
-### Forking and cloning ExaDG
-
-Generate ssh-key via
-```bash
-cd ~/.ssh
-ssh-keygen
-# enter name of ssh-key, e.g., github
-# copy public <ssh-key>.pub to GitHub > Settings > SSH and GPG keys 
-
-# make sure that ssh-agent is running
-eval "$(ssh-agent)"
-# add key to the ssh-agent
-ssh-add <ssh-key>
-```
-
-Fork from the **ExaDG** project *git@github.com:exadg/exadg.git*, which has to be done on the *https://github.com* website. Then clone the project 
-
-```bash
-git clone git@github.com:github_username/exadg.git
-cd exadg/
-```
-
-For ease of use, it makes sense to add a remote (see also [here](https://docs.github.com/en/github/using-git/adding-a-remote) for details)
-
-```bash
-git remote -v
-git remote add exadg git@github.com:exadg/exadg.git
-```
-
-Before finalizing the installation of **ExaDG**, you may first want to install (optional) third party libraries as described below:
+In addition to the third-party libraries installed in combination with deal.II, **ExaDG** itself has some optional third-party libraries:
 
 ### fftw (optional)
 
@@ -287,7 +289,7 @@ When running ExaDG application with likwid, we mainly use the `MEM_DP` option. T
 likwid-mpirun -n <N> -g MEM_DP -m <EXE> <INPUT_FILE>
 ```
 
-### Building ExaDG code
+### ExaDG
 
 Create a *build* directory
 ```bash
@@ -316,7 +318,7 @@ make release
 make -j<N>
 ```
 
-### Running simulations in **ExaDG**
+## Running simulations in **ExaDG**
 
 Simulations are run as follows
 ```bash
