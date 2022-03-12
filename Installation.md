@@ -76,6 +76,8 @@ make
 
 ```bash
 cd $WORKING_DIRECTORY
+mkdir petsc
+cd petsc
 wget https://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.14.5.tar.gz
 wget https://github.com/hypre-space/hypre/archive/refs/tags/v2.20.0.tar.gz -O hypre-v2.20.0.tar.gz 
 tar xf petsc-lite-3.14.5.tar.gz
@@ -100,6 +102,8 @@ Download **trilinos** and run the following commands
 
 ```bash
 cd $WORKING_DIRECTORY
+mkdir trilinos
+cd trilinos
 wget https://github.com/trilinos/Trilinos/archive/trilinos-release-12-12-1.tar.gz
 tar xf trilinos-release-12-12-1.tar.gz 
 cd Trilinos-trilinos-release-12-12-1/
@@ -228,6 +232,9 @@ Installation of the **fftw** library (Fast Fourier transformation) is required f
 Download **fftw** from the website *http://www.fftw.org/download.html*
 
 ```bash
+cd $WORKING_DIRECTORY
+mkdir fftw
+cd fftw
 wget http://fftw.org/fftw-3.3.7.tar.gz
 tar -xf fftw-3.3.7.tar.gz
 cd fftw-3.3.7
@@ -241,6 +248,12 @@ Note: In the figure script, vectorization (AVX) can be enabled, e.g. by `--enabl
 ### Likwid (optional)
 
 Likwid is used for performance measurements. Installation of likwid is optional for **ExaDG**.
+
+```bash
+cd $WORKING_DIRECTORY
+mkdir likwid
+cd likwid
+```
 
 The following steps are required to install **likwid**, see also [github - likwid download-build-and-install](https://github.com/RRZE-HPC/likwid#download-build-and-install):
 
