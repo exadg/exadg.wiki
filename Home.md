@@ -4,13 +4,17 @@ If you want to start working with **ExaDG**, a detailed installation description
 
 * [Installation](https://github.com/exadg/exadg/wiki/Installation)
 
+Running simulations with **ExaDG** is described here:
+
+* [Running simulations](https://github.com/exadg/exadg/wiki/Running-simulations)
+
 A doxygen documentation is provided here
 
 * [Documentation](https://exadg.github.io/exadg/index.html)
 
-If you want to contribute to **ExaDG**, the follwing pages might provide helpful information:
+If you want to contribute to **ExaDG**, the following pages might provide helpful information:
 
-* [Setting up an eclipse project](https://github.com/exadg/exadg/wiki/Setting-up-an-eclipse-project)
+* [Setting up a project in Eclipse](https://github.com/exadg/exadg/wiki/Setting-up-a-project-in-Eclipse)
 * [Working with git](https://github.com/exadg/exadg/wiki/Working-with-git)
 * [Coding conventions](https://github.com/exadg/exadg/wiki/Coding-conventions)
 * [Debugging](https://github.com/exadg/exadg/wiki/Debugging)
