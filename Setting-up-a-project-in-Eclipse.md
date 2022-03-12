@@ -1,4 +1,4 @@
-# Setting up an eclipse project
+# Setting up a project in Eclipse
 
 Start [**eclipse**](https://www.eclipse.org/) and choose your *working_directory/* (see [installation](../Installation)) as "workspace"
 
