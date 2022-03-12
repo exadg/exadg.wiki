@@ -1,5 +1,3 @@
-# Setting up a project in Eclipse
-
 Start [**eclipse**](https://www.eclipse.org/) and choose your *working_directory/* (see [installation](../Installation)) as "workspace"
 
 1. File > New > Project > C/C++ > Makefile Project with Existing Code
