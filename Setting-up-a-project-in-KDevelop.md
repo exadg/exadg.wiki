@@ -17,3 +17,9 @@ Under "Build Sequence", you can define which projects to build and in which sequ
 
 1. Settings > Configure Keyboard Shortcuts > Make changes (it is helpful to use the search bar at the top of the window).
 2. Save your configuration: Manage Schemes > Click on "More Ations" > Export Scheme. 
+
+### Number of cores used for compilation
+
+By default, KDevelop uses all cores available for compilation (even using hyperthreading, e.g. twice the number of physical cores). To set the number of cores used for compilation manually, make the following adjustments:
+
+* Project > Open configuration ... > Make > Check "override number of jobs" and choose "Number of simultaneous jobs".
