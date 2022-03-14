@@ -97,4 +97,4 @@ git push <repository> --delete develoment_branch
 ```
 
 #### Git ask me for my name and email address?
-See [here](https://github.com/dealii/dealii/wiki/Indentation#commit-authorship) for more information. Do fix this problem, edit your `~/.gitconfig` file.
+See [here](https://github.com/dealii/dealii/wiki/Commit-authorship) for more information. Do fix this problem, edit your `~/.gitconfig` file.
