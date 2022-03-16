@@ -207,7 +207,7 @@ Copy the script *config_dealii.sh* from the directory *exadg/scripts/* to the cu
 cp $WORKING_DIRECTORY/exadg/scripts/config_dealii.sh .
 ```
 
-Next, adapt the directory settings at the top of the script and switch on/off **metis**, **petsc**, **trilinos**, e.g. `DEAL_II_WITH_METIS:BOOL="ON"`, and adjust the directories (if switched on). Use `DEAL_II_COMPONENT_EXAMPLES="ON"` to build the tutorial programs, and `DEAL_II_COMPONENT_DOCUMENTATION="ON"` to build the documentation.
+Next, adapt the directory settings at the top of the script and switch on/off **metis**, **petsc**, **trilinos**, e.g. `DEAL_II_WITH_METIS:BOOL="ON"`, and adjust the directories (if switched on). Use `DEAL_II_COMPONENT_EXAMPLES="ON"` to build the tutorial programs, and `DEAL_II_COMPONENT_DOCUMENTATION="ON"` to configure the documentation.
 
 Run the configure script and build the **deal.II** code
 
@@ -217,6 +217,7 @@ make -j<N>
 # optional
 make install
 ```
+Use `make doxygen` to build the documentation. The output informs you where the doxygen files are written. It is described [here](https://github.com/exadg/exadg/wiki/Building-doxygen-documentation) how to open the doxygen documentation using your browser (just replace ExaDG's directories by deal.II's directories).
 
 ## Installing ExaDG
 
