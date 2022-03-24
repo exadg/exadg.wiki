@@ -17,6 +17,7 @@ If you want to contribute to **ExaDG**, the following pages might provide helpfu
 * [Working with IDEs](https://github.com/exadg/exadg/wiki/Working-with-IDEs)
 * [Working with git](https://github.com/exadg/exadg/wiki/Working-with-git)
 * [Coding conventions](https://github.com/exadg/exadg/wiki/Coding-conventions)
+* [Useful knowledge about deal.II](https://github.com/exadg/exadg/wiki/Useful-knowledge-about-deal.II)
 * [Debugging](https://github.com/exadg/exadg/wiki/Debugging)
 * [Running tests](https://github.com/exadg/exadg/wiki/Running-tests)
 * [Building doxygen documentation](https://github.com/exadg/exadg/wiki/Building-doxygen-documentation)
