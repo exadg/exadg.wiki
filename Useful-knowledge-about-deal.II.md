@@ -2,7 +2,7 @@
 
 search for `cell_iterators()`, `active_cell_iterators()` [here](https://www.dealii.org/developer/doxygen/deal.II/group__CPP11.html#gaef378969994082255fbc64366511a7d1).
 
-Active cells are locally-owned or ghosted cells. 
+Active cells are cells that do not have children. 
 
 Often, one is only interested in locally owned cells. A typical use case is e.g. the following loop over cells
 
@@ -31,3 +31,14 @@ for(auto const & cell : triangulation.active_cell_iterators())
   }
 }
 ```
+
+Loop over faces
+```C++
+for(auto const & face : triangulation.active_face_iterators())
+{
+  dealii::Point<dim> point = face->center();
+  ...
+}
+```
+
+
