@@ -8,9 +8,13 @@ Running simulations with **ExaDG** is described here:
 
 * [Running simulations](https://github.com/exadg/exadg/wiki/Running-simulations)
 
-A doxygen documentation is provided here
+A doxygen documentation is provided here:
 
 * [Documentation](https://exadg.github.io/exadg/index.html)
+
+Frequently asked questions:
+
+* [FAQs](https://github.com/exadg/exadg/wiki/FAQs)
 
 If you want to contribute to **ExaDG**, the following pages might provide helpful information:
 
