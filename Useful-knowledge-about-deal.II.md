@@ -1,10 +1,8 @@
 ### Looping over the cells / faces of a triangulation
 
-search for `cell_iterators()`, `active_cell_iterators()` [here](https://www.dealii.org/developer/doxygen/deal.II/group__CPP11.html#gaef378969994082255fbc64366511a7d1).
+For more information, search for `cell_iterators()`, `active_cell_iterators()` in [deal.II's docu](https://www.dealii.org/developer/doxygen/deal.II/group__CPP11.html#gaef378969994082255fbc64366511a7d1). Active cells are cells that do not have children. 
 
-Active cells are cells that do not have children. 
-
-Often, one is only interested in locally owned cells. A typical use case is e.g. the following loop over cells
+Often, one is only interested in locally owned cells. A typical use case is e.g. the following **loop over active cells**
 
 ```C++
 for(auto const & cell : triangulation.active_cell_iterators())
@@ -16,8 +14,20 @@ for(auto const & cell : triangulation.active_cell_iterators())
   }
 }
 ```
+The following range-based loop (over all cells, i.e. also non-active cells)
+```C++
+for(auto const & cell : triangulation)
+{
+  if(cell.is_locally_owned()) // value semantics
+  {
+    dealii::Point<dim> point = cell.center(); // value semantics
+    ...
+  }
+}
+```
+is possible since `dealii::Triangulation` defines the member functions `begin()` and `end()`. This loop is equivalent to `cell : triangulation.cell_iterators()`, with the only difference that `cell` has value semantics and not pointer semantics.
 
-Loop over cells and faces
+**Loop over cells and faces**
 ```C++
 for(auto const & cell : triangulation.active_cell_iterators())
 {
@@ -32,7 +42,7 @@ for(auto const & cell : triangulation.active_cell_iterators())
 }
 ```
 
-Loop over faces
+**Loop over faces**
 ```C++
 for(auto const & face : triangulation.active_face_iterators())
 {
