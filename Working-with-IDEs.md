@@ -42,3 +42,29 @@ Under "Build Sequence", you can define which projects to build and in which sequ
 By default, KDevelop uses all cores available for compilation (even using hyperthreading, e.g. twice the number of physical cores). To set the number of cores used for compilation manually, make the following adjustments:
 
 * Project > Open configuration ... > Make > Check "override number of jobs" and choose "Number of simultaneous jobs".
+
+## VSCode
+
+1. See [VS code docu](https://code.visualstudio.com/docs/cpp/CMake-linux#_prerequisites) for required VS code extensions
+2. `Ctrl + Shift + P`: "CMake: Select a Kit" -> Select e.g. gcc compiler
+3. `Ctrl + Shift + P`: "Preferences: Open Settings (JSON)" -> Add entry to *settings.json* file
+```json
+    "cmake.configureArgs": [
+        "-D DEGREE_MAX=15",
+        "-D DEAL_II_DIR=/path/to/dealii/build",
+        "-D EXADG_WITH_FFTW=ON",
+        "-D FFTW_LIB=/path/to/fftw/install/lib",
+        "-D FFTW_INCLUDE=/path/to/fftw/install/include",
+        "-D EXADG_WITH_LIKWID=ON",
+        "-D LIKWID_LIB=/path/to/likwid/install/lib",
+        "-D LIKWID_INCLUDE=/path/to/likwid/install/include",
+        "-D BUILD_SHARED_LIBS=ON",
+        "-D PICKUP_TESTS=ON"
+    ]
+```
+Set the number of cores for compilation e.g. to 8 (equivalent to `make -j 8`)
+```json
+"cmake.parallelJobs": 8
+```
+4. `Ctrl + Shift + P`: "CMake: Configure"
+5. -> Build
