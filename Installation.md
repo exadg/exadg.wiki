@@ -280,7 +280,7 @@ alias likwid-mpirun='/path/to/likwid-install/bin/likwid-mpirun'
 ```
 Note that e.g. on Ubuntu, likwid might also be available by ```sudo apt install likwid```.
 
-When running ExaDG application with likwid, we mainly use the `MEM_DP` option. To run applications, use
+When running ExaDG applications with likwid, we mainly use the `MEM_DP` option. To run applications, use
 ```bash
 likwid-mpirun -n <N> -g MEM_DP -m <EXE> <INPUT_FILE>
 ```
