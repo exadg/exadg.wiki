@@ -121,7 +121,7 @@ Copy the script *config_petsc.sh* from the directory *exadg/scripts/* to the cur
 cp $WORKING_DIRECTORY/exadg/scripts/config_petsc.sh .
 ```
 
-It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` (or the option `--download-fblaslapack=1` to have it automatically downloaded and installed) and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II**. Next, run the configuration script
+It might be necessary to add `--with-blas-lapack-lib=[COMMA_SEPARATED_BLAS_LIBRARIES]` (or the option `--download-fblaslapack=1` to have it automatically downloaded and installed) and make the `--with-64-bit-indices` setting consistent with 64 bit integers in **deal.II** (`--with-64-bit-indices=1` and `-D DEAL_II_WITH_64BIT_INDICES="ON"`). Next, run the configuration script
 ```bash
 bash config_petsc.sh
 ```
