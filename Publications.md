@@ -160,8 +160,9 @@ url    = {https://mediatum.ub.tum.de/1601025}
 }
 ```
 
-## compressible Navier-Stokes solver
+## compressible Navier-Stokes solver with explicit time stepping (Runge-Kutta methods)
 
+* DG method for compressible flows, explicit Runge-Kutta methods
 ```
 @article{Fehn2019compressible,
 author  = {Fehn, Niklas and Wall, Wolfgang A. and Kronbichler, Martin},
