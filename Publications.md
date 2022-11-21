@@ -1,8 +1,10 @@
 # Publications
 
+This page provides a list of publications containing the main building blocks of **ExaDG**. When using **ExaDG** in your own publication, please consider citation of the relevant building blocks.
+
 ## ExaDG software project
 
-Please consider citing the following paper for acknowledging this software contribution:
+Please consider citation of the following paper for acknowledging this software project as a whole:
 ```
 @InProceedings{ExaDG2020,
 title     = {{ExaDG}: High-Order Discontinuous {G}alerkin for the Exa-Scale},
