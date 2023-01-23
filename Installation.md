@@ -137,9 +137,9 @@ Download **trilinos** and run the following commands
 cd $WORKING_DIRECTORY
 mkdir trilinos
 cd trilinos
-wget https://github.com/trilinos/Trilinos/archive/trilinos-release-12-12-1.tar.gz
-tar xf trilinos-release-12-12-1.tar.gz 
-cd Trilinos-trilinos-release-12-12-1/
+wget https://github.com/trilinos/Trilinos/archive/trilinos-release-13-0-0.tar.gz
+tar xf trilinos-release-13-0-0.tar.gz 
+cd Trilinos-trilinos-release-13-0-0/
 
 mkdir build
 cd build/
