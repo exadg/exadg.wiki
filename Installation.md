@@ -154,6 +154,8 @@ Next, adapt the installation directory as well as `MPIDIR` in the *config_trilin
 
 Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``. On your linux workstation, use e.g. `whereis mpicc` (e.g. resulting in `MPIDIR=/usr`).
 
+The option `Trilinos_ENABLE_SEACASExodus:BOOL=ON` allows us to read Exodus meshes.
+
 Run the configure script and build the **trilinos** code
 
 ```bash
