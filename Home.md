@@ -8,9 +8,13 @@ Running simulations with **ExaDG** is described here:
 
 * [Running simulations](https://github.com/exadg/exadg/wiki/Running-simulations)
 
-A doxygen documentation is provided here:
+A doxygen documentation for **ExaDG** is provided here:
 
 * [Documentation](https://exadg.github.io/exadg/index.html)
+
+A docker container for **ExaDG** is available here:
+
+* [Docker container](https://hub.docker.com/repository/docker/exadg/exadg/general)
 
 Frequently asked questions:
 
