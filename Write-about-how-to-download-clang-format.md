@@ -19,6 +19,7 @@ The **ExaDG** project uses a set of coding conventions. This page describes the 
 ```bash
 ./contrib/utilities/indent-all 
 ```
+The script will try to use a pre-installed version of `clang-format`. Be sure it has version 11.1.0. If you don't have `clang-format` or you have a different version installed, you can simply run `./contrib/utilities/download_clang_format`. This step downloads the right version of `clang-format` into a temporal folder within `exadg`, which is per default checked by `./contrib/utilities/indent-all`.
 * In case of `if`-clauses or `for`-loops with just a single command, use brackets ``{}`` whenever this command lasts over more than one line in order to ease reading the code. 
 * `const` is a trailing keyword, i.e., write `double const value;`. This is just consistent since `double const * ptr;`, `double * const ptr;`, and `double const * const ptr;` have a different meaning.
 
