@@ -31,7 +31,18 @@ You might need to install **python** in order to install **PETSc**. Since **PETS
 You might need to install these packages in order to install **Trilinos**/**PETSc**. Since these libraries are optional, installation of these packages is optional as well, and they might already be pre-installed on your system. See the documentation/support of your linux distribution how to install them (e.g. ```sudo apt-get install libblas-dev liblapack-dev libboost-all-dev``` on Ubuntu).
 
 ### clang-format
-We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. The current version to be used is clang-format-6.0, see also issue https://github.com/exadg/exadg/issues/173. **ExaDG**'s main directory contains the file *.clang-format* containing all the information for formatting.
+We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. To download clang-format, proceed as follows
+```bash
+# navigate to ExaDG directory
+cd contrib/utilities/
+bash ./download_clang_format
+```
+
+To format the code
+```bash
+# navigate to ExaDG directory and run
+./contrib/utilities/indent-all
+```
 
 ### Doxygen 
 See the documentation/support of your linux distribution how to install Doxygen (e.g. `sudo apt-get install doxygen` for Ubuntu).
