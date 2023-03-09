@@ -30,20 +30,6 @@ You might need to install **python** in order to install **PETSc**. Since **PETS
 ### BLAS, LAPACK, BOOST
 You might need to install these packages in order to install **Trilinos**/**PETSc**. Since these libraries are optional, installation of these packages is optional as well, and they might already be pre-installed on your system. See the documentation/support of your linux distribution how to install them (e.g. ```sudo apt-get install libblas-dev liblapack-dev libboost-all-dev``` on Ubuntu).
 
-### clang-format
-We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. To download clang-format, proceed as follows
-```bash
-# navigate to ExaDG directory
-cd contrib/utilities/
-bash ./download_clang_format
-```
-
-To format the code
-```bash
-# navigate to ExaDG directory and run
-./contrib/utilities/indent-all
-```
-
 ### Doxygen 
 See the documentation/support of your linux distribution how to install Doxygen (e.g. `sudo apt-get install doxygen` for Ubuntu).
 
@@ -330,3 +316,17 @@ make -j<N>
 To run simulations with ExaDG, see [Running simulations](https://github.com/exadg/exadg/wiki/Running-simulations).
 
 To run tests with ExaDG, see [Running tests](https://github.com/exadg/exadg/wiki/Running-tests).
+
+### clang-format
+We use the tool **clang-format** to achieve a uniform formatting of the repository's source files. To download clang-format, proceed as follows
+```bash
+# navigate to ExaDG directory
+cd contrib/utilities/
+bash ./download_clang_format
+```
+
+To format the code
+```bash
+# navigate to ExaDG directory and run
+./contrib/utilities/indent-all
+```
