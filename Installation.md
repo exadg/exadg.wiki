@@ -151,7 +151,7 @@ Next, adapt the installation directory as well as `MPIDIR` in the *config_trilin
 
 Hint: To find out the MPI directory on compute clusters (loaded via ``module load <mpi>``), use the command ``module show <mpi>``. On your linux workstation, use e.g. `whereis mpicc` (e.g. resulting in `MPIDIR=/usr`).
 
-The option `Trilinos_ENABLE_SEACASExodus:BOOL=ON` allows us to read Exodus meshes.
+The option `Trilinos_ENABLE_SEACASExodus:BOOL=ON` allows us to read Exodus meshes. To activate this, you also need to set `TPL_ENABLE_Netcdf:BOOL=ON`.
 
 Run the configure script and build the **trilinos** code
 
@@ -167,6 +167,10 @@ Clone the **deal.II** code (current master branch of **deal.II**'s github projec
 
 ```bash
 git clone https://github.com/dealii/dealii.git
+```
+or if you have your own fork of **deal.II**
+```bash
+git clone git@github.com:github_username/dealii.git
 ```
 
 ***
