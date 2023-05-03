@@ -179,7 +179,7 @@ Next, copy the configure script to the current directory and run
 ```bash
 cp $WORKING_DIRECTORY/exadg/scripts/config_hdf5.sh .
 bash ./config_hdf5.sh
-make 
+make -j<N>
 make check
 make install
 make install check
