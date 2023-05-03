@@ -8,12 +8,12 @@ Start [**eclipse**](https://www.eclipse.org/) and choose your *working_directory
   * disable C, enable C++
   * choose Cross GCC
 2. Project > Properties > C/C++ Build
-  * use default build command or user specified build command, e.g., `make -j<N>`
+  * use default build command or a user specified build command. For parallel builds, check "Enable parallel build" with a specified number of jobs under the tab "Behavior"
   * fill in build directory (choose *exadg/build/* directory)
 3. Project > Properties > C/C++ General > Code Analysis: disable 'syntax and semantic errors'
 4. Project > Properties > C/C++ General > Paths and Symbols: use /path/to/dealii/include (for Assembly, GNU C, GNU C++)
 5. Window > Preferences > General > Editors > Text Editors > Annotations > C/C++ Indexer Markers > uncheck all checkboxes > Apply > OK
-6. Via Eclipse Marketplace, install plug-ins such as "Eclipse Web Developer Tools" or "Wild Web Developer" to open .json files and "CMake Editor" to open .cmake files.
+6. Via Help > Eclipse Marketplace, install plug-ins such as "Eclipse Web Developer Tools" or "Wild Web Developer" to open .json files and "CMake Editor" to open .cmake files.
 
 ## KDevelop
 
