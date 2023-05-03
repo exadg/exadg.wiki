@@ -161,6 +161,22 @@ make -j<N>
 make install
 ```
 
+### HDF5
+**HDF5** is an optional dependency used for some postprocessing routines in **ExaDG**. See the documentation/support of your linux distribution how to install **HDF5** (e.g. ```sudo apt install libhdf5-dev``` on Ubuntu). Next, go to your working directory and create a directory called ``hdf5``
+```bash
+cd $WORKING_DIRECTORY
+mkdir hdf5
+```
+Next, copy the configure script to the current directory and run
+```bash
+bash ./config_hdf5.sh
+make 
+make check
+make install
+make install check
+```
+
+
 ### deal.II (mandatory)
 
 Clone the **deal.II** code (current master branch of **deal.II**'s github project)
