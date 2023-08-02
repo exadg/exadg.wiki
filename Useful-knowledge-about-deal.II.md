@@ -14,7 +14,7 @@ for(auto const & cell : triangulation.active_cell_iterators())
   }
 }
 ```
-The following range-based loop (over all cells, i.e. also non-active cells)
+The following range-based loop loops over **all cells** (i.e. active and non-active cells)
 ```C++
 for(auto const & cell : triangulation)
 {
@@ -25,9 +25,9 @@ for(auto const & cell : triangulation)
   }
 }
 ```
-is possible since `dealii::Triangulation` defines the member functions `begin()` and `end()`. This loop is equivalent to `cell : triangulation.cell_iterators()`, with the only difference that `cell` has value semantics and not pointer semantics.
+This is possible since `dealii::Triangulation` defines the member functions `begin()` and `end()`. This loop is equivalent to `cell : triangulation.cell_iterators()`, with the only difference that `cell` has value semantics and not pointer semantics.
 
-**Loop over cells and faces**
+**Loop over both cells and faces (active cells/faces only)**
 ```C++
 for(auto const & cell : triangulation.active_cell_iterators())
 {
@@ -42,7 +42,7 @@ for(auto const & cell : triangulation.active_cell_iterators())
 }
 ```
 
-**Loop over faces**
+**Loop over faces (active faces only)**
 ```C++
 for(auto const & face : triangulation.active_face_iterators())
 {
