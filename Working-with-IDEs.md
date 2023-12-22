@@ -1,6 +1,6 @@
 ## Eclipse
 
-Start [**eclipse**](https://www.eclipse.org/) and choose your *working_directory/* (see [installation](../Installation)) as "workspace"
+Start [**eclipse**](https://www.eclipse.org/) and choose your *working_directory/* (see [installation](https://github.com/exadg/exadg/wiki/Installation)) as "workspace"
 
 1. File > New > Project > C/C++ > Makefile Project with Existing Code
   * fill in Project Name = exadg
