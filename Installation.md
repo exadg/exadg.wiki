@@ -210,13 +210,13 @@ Note that you have to adjust paths in configuration files from _dealii_ to _deal
 
 ***
 
-Download and install **p4est** (mandatory)
+Download and install **p4est** (mandatory, dealii requires p4est_2.2 or newer)
 
 ```bash
 cd $WORKING_DIRECTORY
 mkdir p4est
 cd p4est
-wget http://p4est.github.io/release/p4est-2.0.tar.gz
+wget http://p4est.github.io/release/p4est-2.8.6.tar.gz
 cp $WORKING_DIRECTORY/exadg/scripts/config_p4est.sh .
 # set directories in configure script
 vi config_p4est.sh
