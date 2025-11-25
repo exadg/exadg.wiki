@@ -110,7 +110,7 @@ mkdir petsc
 cd petsc
 wget https://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.14.5.tar.gz
 wget https://github.com/hypre-space/hypre/archive/refs/tags/v2.20.0.tar.gz -O hypre-v2.20.0.tar.gz 
-tar xf petsc-lite-3.14.5.tar.gz
+tar -xf petsc-lite-3.14.5.tar.gz
 cd petsc-3.14.5/
 ```
 Copy the script *config_petsc.sh* from the directory *exadg/scripts/* to the current directory, e.g.,
