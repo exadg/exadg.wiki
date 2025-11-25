@@ -135,7 +135,7 @@ cd $WORKING_DIRECTORY
 mkdir trilinos
 cd trilinos
 wget https://github.com/trilinos/Trilinos/archive/trilinos-release-16-1-0.tar.gz
-tar xf trilinos-release-16-1-0.tar.gz 
+tar -xf trilinos-release-16-1-0.tar.gz 
 cd Trilinos-trilinos-release-16-1-0/
 
 mkdir build
